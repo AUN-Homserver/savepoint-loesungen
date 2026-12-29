@@ -1,0 +1,59 @@
+{
+ "format": 1,
+ "loesungen": [
+  {
+   "id": "dragoon",
+   "titel": "The Legend of Dragoon",
+   "untertitel": "",
+   "plattform": "PlayStation",
+   "farbe": "#ffd84d",
+   "grund": "#3a0716",
+   "stationen": 50,
+   "pruefsumme": "d035a055f9344c3fc6fdfd73f1d0a331ab80b77792c2a5ed966cb03b384e90f1",
+   "paket": "pakete/dragoon-d035a055f9344c3f.json"
+  },
+  {
+   "id": "ff4",
+   "titel": "Final Fantasy IV",
+   "untertitel": "Final Fantasy Anthology",
+   "plattform": "PlayStation",
+   "farbe": "#ffd95e",
+   "grund": "#2a1b45",
+   "stationen": 33,
+   "pruefsumme": "dc3166584e0d3324a8220095ed12534c1751203e88e6a00de7e57d0d6b3e024b",
+   "paket": "pakete/ff4-dc3166584e0d3324.json"
+  },
+  {
+   "id": "ff5",
+   "titel": "Final Fantasy V",
+   "untertitel": "Final Fantasy Anthology",
+   "plattform": "PlayStation",
+   "farbe": "#ffd23f",
+   "grund": "#0b2a31",
+   "stationen": 45,
+   "pruefsumme": "213c6964e5ffaef15a2d6c1f27c0201e4549d48faadce711a5dd099c9352a220",
+   "paket": "pakete/ff5-213c6964e5ffaef1.json"
+  },
+  {
+   "id": "legaia",
+   "titel": "Legend of Legaia",
+   "plattform": "PlayStation",
+   "farbe": "#ffb548",
+   "grund": "#2b1a37",
+   "stationen": 33,
+   "pruefsumme": "44f774422c9015933c50b5c331c647be00a571c7216b1a486c3e7e6f26d1abb7",
+   "paket": "pakete/legaia-44f774422c901593.json"
+  },
+  {
+   "id": "medievil",
+   "titel": "MediEvil",
+   "untertitel": "",
+   "plattform": "PlayStation",
+   "farbe": "#f08a24",
+   "grund": "#0a2b26",
+   "stationen": 22,
+   "pruefsumme": "ade253e88fbcc57ae1d43c45084da052c289153ea01a70c2dcbac07c8d3875c1",
+   "paket": "pakete/medievil-ade253e88fbcc57a.json"
+  }
+ ]
+}
