@@ -15,6 +15,7 @@ for (const id of readdirSync(wurzel)) {
     const fehler: string[] = [];
     page.on('pageerror', (e) => fehler.push(e.message));
     page.on('response', (a) => a.status() >= 400 && fehler.push(`${a.status()} ${a.url()}`));
+    page.on('requestfailed', (a) => fehler.push(`${a.failure()?.errorText} ${a.url()}`));
     await page.route((u) => u.origin !== new URL(baseURL!).origin, (a) => {
       fehler.push(`Zugriff ins Internet: ${a.request().url()}`);
       return a.abort();
@@ -23,6 +24,7 @@ for (const id of readdirSync(wurzel)) {
     await page.evaluate(() => document.fonts.ready);
     expect(await page.evaluate(() => [...document.fonts].filter((f) => f.status === 'error').map((f) => f.family))).toEqual([]);
 
+    expect(fehler).toEqual([]); // vor allem anderen: Ein Fehler im Skript erklärt, warum danach etwas fehlt
     const { stationen } = JSON.parse(readFileSync(join(wurzel, id, 'savepoint.json'), 'utf8')) as { stationen: { id: string; name: string }[] };
     const haken = await page.locator('[data-k^="o:"]').evaluateAll((l) => l.map((e) => (e as HTMLElement).dataset.k!.slice(2)));
     expect(haken, 'Stationsliste veraltet? npm run paket').toEqual(stationen.map((s) => s.id));
