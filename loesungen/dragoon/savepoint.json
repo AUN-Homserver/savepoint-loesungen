@@ -1,0 +1,211 @@
+{
+  "titel": "The Legend of Dragoon",
+  "untertitel": "",
+  "plattform": "PlayStation",
+  "farbe": "#ffd84d",
+  "stationen": [
+    {
+      "id": "seles",
+      "name": "Seles"
+    },
+    {
+      "id": "wald",
+      "name": "Der Wald"
+    },
+    {
+      "id": "hellena1",
+      "name": "Hellena-Gefängnis, erster Besuch"
+    },
+    {
+      "id": "prairie",
+      "name": "Prärie"
+    },
+    {
+      "id": "kalk",
+      "name": "Kalksteinhöhle"
+    },
+    {
+      "id": "bale",
+      "name": "Bale und Schloss Indels"
+    },
+    {
+      "id": "hoax",
+      "name": "Hoax"
+    },
+    {
+      "id": "sumpf",
+      "name": "Marschland und Siebtes Fort"
+    },
+    {
+      "id": "villude",
+      "name": "Vulkan Villude"
+    },
+    {
+      "id": "nest",
+      "name": "Drachennest"
+    },
+    {
+      "id": "lohan1",
+      "name": "Lohan: Medizin für Shana"
+    },
+    {
+      "id": "shirley",
+      "name": "Schrein von Shirley"
+    },
+    {
+      "id": "lohan2",
+      "name": "Lohan: das Heldenturnier"
+    },
+    {
+      "id": "hellena2",
+      "name": "Hellena-Gefängnis, zweiter Besuch"
+    },
+    {
+      "id": "kazas",
+      "name": "Kazas"
+    },
+    {
+      "id": "schloss",
+      "name": "Schwarzes Schloss"
+    },
+    {
+      "id": "fletz1",
+      "name": "Fletz, erster Besuch"
+    },
+    {
+      "id": "barrens",
+      "name": "Barrens"
+    },
+    {
+      "id": "donau",
+      "name": "Donau"
+    },
+    {
+      "id": "fletz2",
+      "name": "Fletz, zweiter Besuch"
+    },
+    {
+      "id": "tal",
+      "name": "Tal der verdrehten Schwerkraft"
+    },
+    {
+      "id": "gigantos",
+      "name": "Heimat der Gigantos"
+    },
+    {
+      "id": "fletz3",
+      "name": "Fletz, dritter Besuch"
+    },
+    {
+      "id": "fury",
+      "name": "Queen Fury"
+    },
+    {
+      "id": "phantom",
+      "name": "Geisterschiff"
+    },
+    {
+      "id": "lidiera",
+      "name": "Lidiera und Unterseehöhle"
+    },
+    {
+      "id": "fueno",
+      "name": "Fueno"
+    },
+    {
+      "id": "insel",
+      "name": "Unterseehöhle und Gefängnisinsel"
+    },
+    {
+      "id": "fletz4",
+      "name": "Fletz: das Fest"
+    },
+    {
+      "id": "furni",
+      "name": "Furni"
+    },
+    {
+      "id": "evergreen",
+      "name": "Immergrüner Wald"
+    },
+    {
+      "id": "deningrad1",
+      "name": "Deningrad"
+    },
+    {
+      "id": "winglies",
+      "name": "Wald der Winglies"
+    },
+    {
+      "id": "kadessa",
+      "name": "Verbotenes Land (Kadessa)"
+    },
+    {
+      "id": "deningrad2",
+      "name": "Deningrad nach dem Angriff"
+    },
+    {
+      "id": "mortal",
+      "name": "Berg des sterblichen Drachen"
+    },
+    {
+      "id": "kashua",
+      "name": "Kashua-Gletscher"
+    },
+    {
+      "id": "flanvel",
+      "name": "Turm von Flanvel"
+    },
+    {
+      "id": "schnee",
+      "name": "Schneefeld und Fort Magrad"
+    },
+    {
+      "id": "vellweb",
+      "name": "Vellweb"
+    },
+    {
+      "id": "wueste",
+      "name": "Death Frontier"
+    },
+    {
+      "id": "ulara",
+      "name": "Ulara"
+    },
+    {
+      "id": "rouge",
+      "name": "Fletz und Rouge"
+    },
+    {
+      "id": "aglis",
+      "name": "Aglis"
+    },
+    {
+      "id": "zenebatos",
+      "name": "Zenebatos"
+    },
+    {
+      "id": "extras",
+      "name": "Jetzt fällig: die Nebenquests"
+    },
+    {
+      "id": "mayfil",
+      "name": "Mayfil"
+    },
+    {
+      "id": "baum",
+      "name": "Der Göttliche Baum"
+    },
+    {
+      "id": "mond",
+      "name": "Der Mond, der niemals untergeht"
+    },
+    {
+      "id": "finale",
+      "name": "Finale: Zieg und Melbu Frahma"
+    }
+  ],
+  "grund": "#3a0716",
+  "schrift": "schriften/grenze-gotisch-latin-600-normal.woff2",
+  "titelmass": 1
+}

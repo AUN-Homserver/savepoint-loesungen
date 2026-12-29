@@ -1,0 +1,4 @@
+/* Lokale Schriften statt Google Fonts, Lizenz: SIL Open Font License, siehe *-LIZENZ.txt */
+@font-face{font-family:"Forum";font-style:normal;font-display:swap;font-weight:400;src:url(forum-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Hind";font-style:normal;font-display:swap;font-weight:400;src:url(hind-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Hind";font-style:normal;font-display:swap;font-weight:600;src:url(hind-latin-600-normal.woff2) format("woff2")}

@@ -1,0 +1,17 @@
+{
+  "name": "savepoint-loesungen",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=26" },
+  "scripts": {
+    "paket": "node scripts/paket.ts",
+    "katalog": "node scripts/katalog.ts",
+    "lint": "tsc --noEmit",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}

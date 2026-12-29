@@ -1,0 +1,7 @@
+node_modules
+/katalog/
+test-results/
+playwright-report/
+.claude/
+.vscode/
+.idea/

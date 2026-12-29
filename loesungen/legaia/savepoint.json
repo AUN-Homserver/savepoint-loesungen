@@ -1,0 +1,142 @@
+{
+  "titel": "Legend of Legaia",
+  "plattform": "PlayStation",
+  "farbe": "#ffb548",
+  "stationen": [
+    {
+      "id": "rimelm",
+      "name": "Rim Elm"
+    },
+    {
+      "id": "quelle",
+      "name": "Hunter’s Spring und Schloss Drake"
+    },
+    {
+      "id": "hoehle",
+      "name": "Snowdrift Cave"
+    },
+    {
+      "id": "rikuroa",
+      "name": "Mt. Rikuroa"
+    },
+    {
+      "id": "drake2",
+      "name": "Schloss Drake und das Wassertor"
+    },
+    {
+      "id": "biron",
+      "name": "Biron-Kloster"
+    },
+    {
+      "id": "west",
+      "name": "West Voz Forest"
+    },
+    {
+      "id": "ost",
+      "name": "East Voz Forest"
+    },
+    {
+      "id": "zeto",
+      "name": "Zetos Dungeon"
+    },
+    {
+      "id": "windhoehle",
+      "name": "Ancient Wind Cave"
+    },
+    {
+      "id": "jeremi",
+      "name": "Jeremi und die Sky Gardens"
+    },
+    {
+      "id": "vidna",
+      "name": "Vidna"
+    },
+    {
+      "id": "octam",
+      "name": "Octam und das Schattentor"
+    },
+    {
+      "id": "fire",
+      "name": "Unteres Octam und Fire Path"
+    },
+    {
+      "id": "salz",
+      "name": "Spring Salts und Ratayu"
+    },
+    {
+      "id": "letona",
+      "name": "Mt. Letona"
+    },
+    {
+      "id": "dohati",
+      "name": "Van Saryu und Dohatis Schloss"
+    },
+    {
+      "id": "karisto",
+      "name": "Aufzug nach Karisto"
+    },
+    {
+      "id": "sol",
+      "name": "Der Turm Sol"
+    },
+    {
+      "id": "usha",
+      "name": "Usha Research Center"
+    },
+    {
+      "id": "urumais",
+      "name": "Uru Mais"
+    },
+    {
+      "id": "nivora",
+      "name": "Nivora Ravine"
+    },
+    {
+      "id": "buma",
+      "name": "Buma und Caras Lied"
+    },
+    {
+      "id": "dhini",
+      "name": "Mt. Dhini und Soren Camp"
+    },
+    {
+      "id": "zora",
+      "name": "Zoras schwebendes Schloss"
+    },
+    {
+      "id": "conkram",
+      "name": "Conkram, heute und damals"
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue’s Tower"
+    },
+    {
+      "id": "jette",
+      "name": "Jettes Festung"
+    },
+    {
+      "id": "heim",
+      "name": "Rim Elm und Tetsu"
+    },
+    {
+      "id": "noaru",
+      "name": "Uru Mais und Noaru Valley"
+    },
+    {
+      "id": "geheim",
+      "name": "Die geheimen Ra-Seru-Zauber"
+    },
+    {
+      "id": "bio",
+      "name": "Bio Castle in Juggernaut"
+    },
+    {
+      "id": "ende",
+      "name": "Die vier Enden"
+    }
+  ],
+  "grund": "#2b1a37",
+  "schrift": "schriften/grenze-latin-800-normal.woff2",
+  "titelmass": 1
+}

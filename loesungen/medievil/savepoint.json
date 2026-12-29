@@ -1,0 +1,99 @@
+{
+  "titel": "MediEvil",
+  "untertitel": "",
+  "plattform": "PlayStation",
+  "farbe": "#f08a24",
+  "stationen": [
+    {
+      "id": "gruft",
+      "name": "Dans Gruft"
+    },
+    {
+      "id": "friedhof",
+      "name": "Der Friedhof"
+    },
+    {
+      "id": "huegel",
+      "name": "Friedhofshügel"
+    },
+    {
+      "id": "mausoleum",
+      "name": "Mausoleum auf dem Hügel"
+    },
+    {
+      "id": "rueckkehr",
+      "name": "Rückkehr zum Friedhof"
+    },
+    {
+      "id": "felder",
+      "name": "Vogelscheuchenfelder"
+    },
+    {
+      "id": "schlucht",
+      "name": "Kürbisschlucht"
+    },
+    {
+      "id": "kuerbis",
+      "name": "Der Kürbiskönig"
+    },
+    {
+      "id": "dorf",
+      "name": "Das schlafende Dorf"
+    },
+    {
+      "id": "garten",
+      "name": "Garten der Anstalt"
+    },
+    {
+      "id": "anstalt",
+      "name": "In der Anstalt"
+    },
+    {
+      "id": "ameisen",
+      "name": "Die Ameisenhöhlen"
+    },
+    {
+      "id": "wald",
+      "name": "Die verzauberte Erde"
+    },
+    {
+      "id": "suempfe",
+      "name": "Sümpfe der alten Toten"
+    },
+    {
+      "id": "see",
+      "name": "Der See"
+    },
+    {
+      "id": "kristall",
+      "name": "Die Kristallhöhlen"
+    },
+    {
+      "id": "galgen",
+      "name": "Der Galgenweg"
+    },
+    {
+      "id": "ruinen",
+      "name": "Die Spukruine"
+    },
+    {
+      "id": "schiff",
+      "name": "Das Geisterschiff"
+    },
+    {
+      "id": "halle",
+      "name": "Die Eingangshalle"
+    },
+    {
+      "id": "zeit",
+      "name": "Die Zeitmaschine"
+    },
+    {
+      "id": "zarok",
+      "name": "Zaroks Versteck"
+    }
+  ],
+  "grund": "#0a2b26",
+  "schrift": "schriften/jolly-lodger-latin-400-normal.woff2",
+  "titelmass": 1.44
+}

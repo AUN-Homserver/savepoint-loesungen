@@ -1,0 +1,143 @@
+{
+  "titel": "Final Fantasy IV",
+  "untertitel": "Final Fantasy Anthology",
+  "plattform": "PlayStation",
+  "farbe": "#ffd95e",
+  "stationen": [
+    {
+      "id": "baron",
+      "name": "Schloss und Stadt Baron"
+    },
+    {
+      "id": "nebel",
+      "name": "Nebelhöhle und Mist"
+    },
+    {
+      "id": "kaipo",
+      "name": "Kaipo"
+    },
+    {
+      "id": "wasserweg",
+      "name": "Unterirdischer Wasserweg"
+    },
+    {
+      "id": "damcyan",
+      "name": "Schloss Damcyan"
+    },
+    {
+      "id": "loewe",
+      "name": "Höhle des Ameisenlöwen"
+    },
+    {
+      "id": "hobs",
+      "name": "Mount Hobs"
+    },
+    {
+      "id": "fabul",
+      "name": "Die Schlacht um Fabul"
+    },
+    {
+      "id": "mysidia",
+      "name": "Mysidia"
+    },
+    {
+      "id": "berg",
+      "name": "Mount Ordeals"
+    },
+    {
+      "id": "baron2",
+      "name": "Zurück nach Baron"
+    },
+    {
+      "id": "kanal",
+      "name": "Kanal und Schloss Baron"
+    },
+    {
+      "id": "welt",
+      "name": "Mit dem Luftschiff unterwegs"
+    },
+    {
+      "id": "troia",
+      "name": "Troia"
+    },
+    {
+      "id": "magnet",
+      "name": "Magnethöhle"
+    },
+    {
+      "id": "zot",
+      "name": "Turm von Zot"
+    },
+    {
+      "id": "zwerge",
+      "name": "In die Unterwelt"
+    },
+    {
+      "id": "babil",
+      "name": "Turm von Babil, unterer Teil"
+    },
+    {
+      "id": "eblan",
+      "name": "Höhle von Eblan"
+    },
+    {
+      "id": "babil2",
+      "name": "Turm von Babil, oberer Teil"
+    },
+    {
+      "id": "tomra",
+      "name": "Tomra und Vorbereitung"
+    },
+    {
+      "id": "feymarch",
+      "name": "Feymarch: Asura und Leviathan"
+    },
+    {
+      "id": "sylphen",
+      "name": "Sylphenhöhle und Yang"
+    },
+    {
+      "id": "siegel",
+      "name": "Die versiegelte Höhle"
+    },
+    {
+      "id": "wal",
+      "name": "Mysidia: der Wal des Mondes"
+    },
+    {
+      "id": "mond",
+      "name": "Der Mond und Fusoya"
+    },
+    {
+      "id": "riese",
+      "name": "Der Riese von Babil"
+    },
+    {
+      "id": "odin",
+      "name": "Odin in Baron"
+    },
+    {
+      "id": "excalibur",
+      "name": "Excalibur schmieden"
+    },
+    {
+      "id": "bahamut",
+      "name": "Bahamut"
+    },
+    {
+      "id": "tiefe1",
+      "name": "Mondtiefen: die ersten Schätze"
+    },
+    {
+      "id": "tiefe2",
+      "name": "Mondtiefen: die großen Waffen"
+    },
+    {
+      "id": "kern",
+      "name": "Mondkern und Zeromus"
+    }
+  ],
+  "grund": "#2a1b45",
+  "schrift": "schriften/forum-latin-400-normal.woff2",
+  "titelmass": 1
+}

@@ -1,0 +1,191 @@
+{
+  "titel": "Final Fantasy V",
+  "untertitel": "Final Fantasy Anthology",
+  "plattform": "PlayStation",
+  "farbe": "#ffd23f",
+  "stationen": [
+    {
+      "id": "meteor",
+      "name": "Meteor und Piratenhöhle"
+    },
+    {
+      "id": "tule",
+      "name": "Tule"
+    },
+    {
+      "id": "wind",
+      "name": "Wind-Schrein"
+    },
+    {
+      "id": "kanal",
+      "name": "Torna-Kanal"
+    },
+    {
+      "id": "wrack",
+      "name": "Schiffsfriedhof"
+    },
+    {
+      "id": "nordberg",
+      "name": "Kerwin und Nordberg"
+    },
+    {
+      "id": "walz",
+      "name": "Walz und der Wasserkristall"
+    },
+    {
+      "id": "shiva",
+      "name": "Schloss Tycoon und Shiva"
+    },
+    {
+      "id": "feuerschiff",
+      "name": "Karnak und das Feuerschiff"
+    },
+    {
+      "id": "karnak",
+      "name": "Flucht aus Schloss Karnak"
+    },
+    {
+      "id": "bibliothek",
+      "name": "Bibliothek der Alten"
+    },
+    {
+      "id": "meer",
+      "name": "Easterly, Ramuh und Jachol"
+    },
+    {
+      "id": "crescent",
+      "name": "Crescent und der schwarze Chocobo"
+    },
+    {
+      "id": "rikks",
+      "name": "Rikks und der Keller von Walz"
+    },
+    {
+      "id": "gorn",
+      "name": "Treibsand und Gorn"
+    },
+    {
+      "id": "katapult",
+      "name": "Katapult und Luftschiff"
+    },
+    {
+      "id": "geschuetze",
+      "name": "Adamantit und die Geschütze"
+    },
+    {
+      "id": "ronka",
+      "name": "Ruinen von Ronka"
+    },
+    {
+      "id": "meteore",
+      "name": "Drei Meteore und der Abschied"
+    },
+    {
+      "id": "bruecke",
+      "name": "X-Deaths Schloss und die Große Brücke"
+    },
+    {
+      "id": "mogry",
+      "name": "Lugor und die Mogrys"
+    },
+    {
+      "id": "val",
+      "name": "Schloss Val und Kelb"
+    },
+    {
+      "id": "drachental",
+      "name": "Tal der Drachen"
+    },
+    {
+      "id": "flotte",
+      "name": "Surgate und Zezas Flotte"
+    },
+    {
+      "id": "barriere",
+      "name": "Barriereturm"
+    },
+    {
+      "id": "gill",
+      "name": "Gills Schrein"
+    },
+    {
+      "id": "moore",
+      "name": "Moore und der Große Wald"
+    },
+    {
+      "id": "shoat",
+      "name": "Shoat im Chocobo-Wald"
+    },
+    {
+      "id": "schloss",
+      "name": "X-Deaths Schloss"
+    },
+    {
+      "id": "vereint",
+      "name": "Die vereinte Welt"
+    },
+    {
+      "id": "pyramide",
+      "name": "Pyramide"
+    },
+    {
+      "id": "versiegelt",
+      "name": "Mellusion und das Versiegelte Schloss"
+    },
+    {
+      "id": "mirage",
+      "name": "Mirage, das versteckte Dorf"
+    },
+    {
+      "id": "insel",
+      "name": "Inselschrein"
+    },
+    {
+      "id": "gabel",
+      "name": "Gabelturm: Holy und Flare"
+    },
+    {
+      "id": "graben",
+      "name": "Großer Meeresgraben"
+    },
+    {
+      "id": "faelle",
+      "name": "Easterly-Fälle"
+    },
+    {
+      "id": "versunken",
+      "name": "Gogo und Odin"
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix-Turm und Bahamut"
+    },
+    {
+      "id": "rochen",
+      "name": "Stingray und Magic Lamp"
+    },
+    {
+      "id": "riss",
+      "name": "N-Zone: Wüste bis Wald"
+    },
+    {
+      "id": "studierzimmer",
+      "name": "N-Zone: Wasserfälle und Bibliothek"
+    },
+    {
+      "id": "nschloss",
+      "name": "N-Zone: Das schwebende Schloss"
+    },
+    {
+      "id": "ende",
+      "name": "N-Zone: Das Nichts und X-Death"
+    },
+    {
+      "id": "superbosse",
+      "name": "Omega und Shinryu"
+    }
+  ],
+  "grund": "#0b2a31",
+  "schrift": "schriften/philosopher-latin-700-normal.woff2",
+  "titelmass": 1
+}
