@@ -54,6 +54,17 @@
    "stationen": 22,
    "pruefsumme": "ade253e88fbcc57ae1d43c45084da052c289153ea01a70c2dcbac07c8d3875c1",
    "paket": "pakete/medievil-ade253e88fbcc57a.json"
+  },
+  {
+   "id": "spyro-anb",
+   "titel": "The Legend of Spyro - A New Beginning",
+   "untertitel": "",
+   "plattform": "Playstation 2",
+   "farbe": "#d6ee72",
+   "grund": "#1d0d28",
+   "stationen": 50,
+   "pruefsumme": "6d7607377ae40733711adf21cc6ffffadd8208410e62bc809047b31318f40df4",
+   "paket": "pakete/spyro-anb-6d7607377ae40733.json"
   }
  ]
 }
