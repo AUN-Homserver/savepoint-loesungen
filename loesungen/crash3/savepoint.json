@@ -1,0 +1,175 @@
+{
+  "titel": "Crash Bandicoot 3",
+  "untertitel": "Warped",
+  "plattform": "Playstation",
+  "farbe": "#7fe3e0",
+  "grund": "#06303a",
+  "schrift": "schriften/lilita-one-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "toadvillage",
+      "name": "Toad Village"
+    },
+    {
+      "id": "underpressure",
+      "name": "Under Pressure"
+    },
+    {
+      "id": "orientexpress",
+      "name": "Orient Express"
+    },
+    {
+      "id": "boneyard",
+      "name": "Bone Yard"
+    },
+    {
+      "id": "makinwaves",
+      "name": "Makin' Waves"
+    },
+    {
+      "id": "tinytiger",
+      "name": "Tiny Tiger"
+    },
+    {
+      "id": "geewiz",
+      "name": "Gee Wiz"
+    },
+    {
+      "id": "hangemhigh",
+      "name": "Hang'em High"
+    },
+    {
+      "id": "hogride",
+      "name": "Hog Ride"
+    },
+    {
+      "id": "tombtime",
+      "name": "Tomb Time"
+    },
+    {
+      "id": "midnightrun",
+      "name": "Midnight Run"
+    },
+    {
+      "id": "dingodile",
+      "name": "Dingodile"
+    },
+    {
+      "id": "dinomight",
+      "name": "Dino Might!"
+    },
+    {
+      "id": "deeptrouble",
+      "name": "Deep Trouble"
+    },
+    {
+      "id": "hightime",
+      "name": "High Time"
+    },
+    {
+      "id": "roadcrash",
+      "name": "Road Crash"
+    },
+    {
+      "id": "doubleheader",
+      "name": "Double Header"
+    },
+    {
+      "id": "ntropy",
+      "name": "N. Tropy"
+    },
+    {
+      "id": "sphynxinator",
+      "name": "Sphynxinator"
+    },
+    {
+      "id": "byebyeblimps",
+      "name": "Bye Bye Blimps"
+    },
+    {
+      "id": "tellnotales",
+      "name": "Tell No Tales"
+    },
+    {
+      "id": "futurefrenzy",
+      "name": "Future Frenzy"
+    },
+    {
+      "id": "tombwader",
+      "name": "Tomb Wader"
+    },
+    {
+      "id": "ngin",
+      "name": "N. Gin"
+    },
+    {
+      "id": "gonetomorrow",
+      "name": "Gone Tomorrow"
+    },
+    {
+      "id": "orangeasphalt",
+      "name": "Orange Asphalt"
+    },
+    {
+      "id": "flamingpassion",
+      "name": "Flaming Passion"
+    },
+    {
+      "id": "madbombers",
+      "name": "Mad Bombers"
+    },
+    {
+      "id": "buglite",
+      "name": "Bug Lite"
+    },
+    {
+      "id": "cortex",
+      "name": "Neo Cortex und Uka Uka"
+    },
+    {
+      "id": "erstezehn",
+      "name": "Die ersten zehn Relikte"
+    },
+    {
+      "id": "skicrazed",
+      "name": "Ski Crazed"
+    },
+    {
+      "id": "hangemhigh27",
+      "name": "Hang'em High, zweiter Eingang"
+    },
+    {
+      "id": "hotcoco",
+      "name": "Hot Coco"
+    },
+    {
+      "id": "eggipusrex",
+      "name": "Eggipus Rex"
+    },
+    {
+      "id": "farbrunde",
+      "name": "Rückkehr mit den Farben"
+    },
+    {
+      "id": "area51",
+      "name": "Area 51?"
+    },
+    {
+      "id": "futurefrenzy29",
+      "name": "Future Frenzy, zweiter Eingang"
+    },
+    {
+      "id": "ringsofpower",
+      "name": "Rings of Power"
+    },
+    {
+      "id": "zweitesende",
+      "name": "Cortex zum Zweiten"
+    },
+    {
+      "id": "hundertfuenf",
+      "name": "Die letzten Prozent bis 105"
+    }
+  ]
+}
