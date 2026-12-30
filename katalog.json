@@ -13,6 +13,17 @@
    "paket": "pakete/bf3-35e22aadbe017cd3.json"
   },
   {
+   "id": "crash1",
+   "titel": "Crash Bandicoot",
+   "untertitel": "",
+   "plattform": "Playstation",
+   "farbe": "#ffb27a",
+   "grund": "#2b1a06",
+   "stationen": 34,
+   "pruefsumme": "9bfc3e68e32e0a456fb0dc6f08292227d8d657a9933eb62328758ec51f1983a1",
+   "paket": "pakete/crash1-9bfc3e68e32e0a45.json"
+  },
+  {
    "id": "dragoon",
    "titel": "The Legend of Dragoon",
    "untertitel": "",
