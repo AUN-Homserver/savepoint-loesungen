@@ -1,0 +1,93 @@
+/* Crash Bandicoot 3: Zeitmaschine bei Nacht, Messingrad, Kristall */
+:root{color-scheme:light dark;--nacht:#06303a;--tief:#04252d;--akz:#7fe3e0;--messing:#e8b04a;
+ --bg:light-dark(#e8f3f1,#05222a);--feld:light-dark(#d3e6e4,#0b3540);--tinte:light-dark(#08262d,#e6f5f3);--leise:light-dark(#3d5b61,#a3c4c5);--linie:light-dark(#a9c8c6,#21525d);
+ --link:light-dark(#075a66,#7fe3e0);--warn:light-dark(#ffdfeb,#4b1f35);--warnt:light-dark(#5c1034,#ffd3e3);
+ --saphir:#7db8ff;--gold:#f3c55a;--platin:#e3edf2;--heiss:light-dark(#b3286a,#ff8fbd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:66px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--tinte);font:400 16.5px/1.6 Sora,system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2,.titel h3,.ziffern,.prozent{font-family:"Lilita One",Sora,sans-serif;font-weight:400;line-height:1.1;text-wrap:balance}
+h3{font-size:1.1rem;line-height:1.3;margin:1.6em 0 .6em}p{margin:.6em 0}a{color:var(--link);text-underline-offset:3px}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;min-height:46px;padding:8px 18px;border-radius:23px;border:2px solid currentColor;background:none;font-weight:600}
+button:disabled{opacity:.5;cursor:default}[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--heiss);outline-offset:3px}nav :focus-visible,.kopf :focus-visible,.tafel :focus-visible,.uhrwerk :focus-visible{outline-color:#fff}
+.nurvorlesen{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.defs{position:absolute}
+nav{position:sticky;top:0;z-index:5;background:#06303a;color:#e6f5f3}nav div{display:flex;overflow-x:auto;max-width:1160px;margin:auto;padding:0 8px;scrollbar-width:none}
+nav a{flex:none;display:flex;align-items:center;min-height:50px;padding:0 12px;color:inherit;text-decoration:none;font-size:15px;font-weight:600}nav a:hover{color:var(--akz);text-decoration:underline}nav a:focus-visible{outline-offset:-4px}
+header{position:relative;background:#062a2c;color:#e6f5f3}#held{display:block;width:100%;height:auto;aspect-ratio:520/560}.schema .e-klar{stroke:#04252d;stroke-width:1}.anz b{display:block}
+.kopf{padding:20px 20px 30px}h1{margin:0;font-size:clamp(2.6rem,11vw,4rem);color:#fff}.unter{margin:4px 0 0;font:400 1.9rem/1.1 "Lilita One",sans-serif;color:var(--messing)}.worum{max-width:34ch}
+.los{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:18px}#weiter{background:var(--akz);color:#04252d;border-color:var(--akz);padding:10px 24px;text-align:left}#weiter:hover{background:#fff}
+main{max-width:1160px;margin:auto;padding:0 16px 140px}section{padding-top:52px}section>h2{font-size:clamp(1.9rem,6vw,2.7rem);margin:0 0 .4em}.lead{color:var(--leise);max-width:62ch}
+.ico{width:26px;height:26px;flex:none}.e-klar{fill:#dcebf0}.e-rot{fill:#ef4e4e}.e-lila{fill:#b07bea}.e-blau{fill:#5a9cf5}.e-gruen{fill:#4cc977}.e-gelb{fill:#ffd84a}.e-kristall{fill:#ff8fbd}.k-holz{fill:#d59a55}.kz{font:700 13px Sora,sans-serif;fill:#04252d}
+.e-relikt{fill:currentColor}.saphir{--r:var(--saphir)}.gold{--r:var(--gold)}.platin{--r:var(--platin)}
+/* Scheiben */
+.zahn{fill:var(--messing)}.epb{fill:#fff}.tor{fill:#3c6d77}.scheibe{display:block}
+.ep-urzeit .tor{fill:#96482a}.ep-aegypten .tor{fill:#9a6412}.ep-mauer .tor{fill:#9b3434}.ep-mittelalter .tor{fill:#3f7040}.ep-arabien .tor{fill:#2a4f94}.ep-piraten .tor{fill:#0f7088}.ep-tiefsee .tor{fill:#0b4a7c}.ep-flieger .tor{fill:#626f35}.ep-strasse .tor{fill:#a13f63}.ep-zukunft .tor{fill:#434f7e}.ep-boss .tor{fill:#2a2230}.ep-nabe .tor{fill:#06303a}
+/* Zeitachse */
+#achse{list-style:none;margin:24px 0 0;padding:0}#achse li{display:grid;grid-template-columns:72px 1fr;gap:14px;position:relative;padding-bottom:20px}#achse li:not(:last-child):before{content:"";position:absolute;left:34px;top:60px;bottom:-6px;width:4px;background:var(--messing)}
+#achse .scheibe{width:72px;position:relative}#achse h3{margin:4px 0 2px}#achse a{display:inline-flex;align-items:center;min-height:44px;margin-right:18px}
+/* Start */
+.zwei{display:grid;gap:24px}.wissen{margin:0}.wissen div{padding:12px 0;border-top:1px solid var(--linie)}.wissen dt{font-weight:700}.wissen dd{margin:2px 0 0}
+.tasten{margin:0;display:grid;gap:0 32px}.tasten div{display:grid;grid-template-columns:132px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--linie)}.tasten dt{font-weight:700}.tasten dd{margin:0}.tasten em{font-style:normal;color:var(--leise)}
+ul{padding-left:1.2em}li{margin:.45em 0}
+figure{margin:20px 0}figcaption{font-size:14.5px;color:var(--leise);margin-top:8px}.schema{display:block;width:100%;max-width:460px;background:var(--feld);border-radius:16px}
+/* Suche */
+#suchb{margin:18px 0 8px}#suchb label{display:block;font-weight:700;margin-bottom:6px}#q{width:100%;max-width:460px;min-height:50px;padding:8px 18px;border:2px solid var(--linie);border-radius:25px;background:light-dark(#fff,#0b3540)}#treffer{min-height:1.6em;color:var(--leise)}
+/* Stationen */
+.raum{padding-top:26px}.raum>h2{font-size:1.7rem;margin:0;color:var(--link)}.raum>p{margin:4px 0 0;color:var(--leise)}
+.ort{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px 14px;padding:30px 0;position:relative}.ort+.ort{border-top:1px solid var(--linie)}
+.ort>.rad{align-self:center}.titel{align-self:center}.titel h3{font-size:1.7rem;margin:0}.titel p{margin:2px 0 0;font-size:15px;color:var(--leise)}.tafel,.text{grid-column:1/-1;min-width:0}
+.text ol{padding-left:1.4em;margin:14px 0}.text ol li::marker{color:var(--leise)}
+.vorher{background:var(--warn);color:var(--warnt);border-radius:14px;padding:12px 16px}.vorher p{margin:.3em 0}
+.tipp{font-size:16px}.tipp b{display:inline-block;margin-right:4px;color:var(--link)}
+.tafel{background:#06303a;color:#e6f5f3;border-radius:18px;padding:14px 16px;align-self:start}.tafel a{color:var(--akz)}
+.anz{display:flex;gap:10px;margin:.5em 0;font-size:15px;line-height:1.5}
+.zeiten{margin-top:12px;padding-top:10px;border-top:1px solid #2b5b66}.zkopf{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:15px}
+.fassung{display:inline-flex}.fassung button{min-width:54px;min-height:44px;padding:4px 10px;border:2px solid #4b7f8a;font-size:15px}.fassung button:first-child{border-radius:22px 0 0 22px;border-right:0}.fassung button:last-child{border-radius:0 22px 22px 0}.fassung [aria-pressed=true]{background:var(--akz);color:#04252d;border-color:var(--akz)}
+.zeiten dl{margin:8px 0 10px}.zeiten dl div{display:flex;justify-content:space-between;align-items:center;padding:3px 0}.zeiten dt{display:flex;align-items:center;gap:8px;color:var(--r);font-weight:600;font-size:15px}.zeiten dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums;font-size:18px}
+.zuruhr{width:100%;font-size:15px;border-color:#4b7f8a}.zuruhr:hover{background:#0f4552}
+.ck{display:inline-flex;align-items:center;gap:12px;min-height:46px;cursor:pointer;font-weight:600}.ck input{appearance:none;flex:none;width:26px;height:26px;margin:0;border:2px solid var(--link);border-radius:7px;background:light-dark(#fff,#05222a);display:grid;place-content:center}.ck input:checked{background:var(--link)}.ck input:checked:after{content:"";width:7px;height:13px;margin-top:-3px;border:solid var(--bg);border-width:0 3px 3px 0;transform:rotate(42deg)}
+.fertig .rad{opacity:.45}.fertig .titel h3{color:var(--leise);text-decoration:line-through;text-decoration-thickness:2px}
+/* Stoppuhr */
+.uhrwerk{background:#06303a;color:#e6f5f3;border-radius:24px;padding:20px 18px;text-align:center;margin-top:20px}.wahl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}.uhrwerk label{font-weight:600}
+.uhrwerk select,.uhrwerk input{min-height:46px;border-radius:12px;border:2px solid #4b7f8a;background:#04252d;color:#e6f5f3;padding:6px 12px;max-width:100%}
+.ziffern{font-size:clamp(3.6rem,19vw,6.6rem);font-variant-numeric:tabular-nums;color:var(--messing);margin:14px 0}
+.knoepfe{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:12px 0}.uhrwerk button.haupt{background:var(--akz);border-color:var(--akz);color:#04252d;min-width:130px}.kistchen button{border-color:#4b7f8a;padding:6px 16px}.kistchen .ico{width:32px;height:32px;display:block}
+#uform{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin-top:18px}#uform input{width:130px;font-variant-numeric:tabular-nums}
+.urteil{margin-top:20px}#uurteil{font-size:1.15rem;min-height:1.7em}.skala{position:relative;height:22px;border-radius:11px;background:var(--feld);overflow:hidden;margin:12px 0}.skala i{position:absolute;top:0;bottom:0;background:var(--r);border-right:2px solid var(--tief)}.skala b{position:absolute;top:0;bottom:0;width:6px;margin-left:-3px;background:#d3216d}
+#uabstand{margin:0}#uabstand div{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--linie)}#uabstand dt{width:92px;font-weight:700}#uabstand dt:before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--r);border:1px solid var(--tief);margin-right:8px}#uabstand dd{margin:0;font-variant-numeric:tabular-nums}
+.urteil .knoepfe{justify-content:flex-start;margin-top:18px}.urteil .haupt{background:var(--link);border-color:var(--link);color:var(--bg)}
+#ubest{list-style:none;padding:0}#ubest li{display:grid;grid-template-columns:1fr auto;gap:2px 14px;align-items:center;border-top:1px solid var(--linie);padding:8px 0;margin:0}#ubest button{font-size:15px;padding:4px 14px}#ubest b{font-variant-numeric:tabular-nums}
+/* Sammelliste */
+.stand{display:grid;gap:6px 32px;align-items:center}.prozent{font-size:4.6rem;margin:0;color:var(--link)}.prozent b{font-weight:400}#zaehler{margin:0;display:flex;flex-wrap:wrap;gap:8px 26px}#zaehler dt{font-size:14.5px;color:var(--leise)}#zaehler dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+.legende{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;margin:18px 0}.legende span{display:inline-flex;align-items:center;gap:6px}
+.matrix .ico,.legende .ico,.anz .ico{filter:drop-shadow(0 0 .7px var(--tinte))}.matrix .e-relikt,.legende .e-relikt{color:var(--r);stroke:#04252d;stroke-width:.8}.saphir{color:var(--r)}
+.matrix .saphir .e-relikt,.legende .saphir .e-relikt{color:#4d95ea}
+.zl{display:grid;grid-template-columns:minmax(0,1fr) repeat(5,44px);align-items:center;border-top:1px solid var(--linie);min-height:52px}.zl>a{font-size:15px;line-height:1.3;padding:11px 4px 11px 0}.zl .ck{justify-content:center;width:44px;gap:0;position:relative}
+.zl .ck input{position:absolute;inset:1px 0;width:44px;height:44px;border:2px solid transparent;border-radius:12px;background:none}.zl .ck input:checked{border-color:var(--link);background:none}.zl .ck input:checked:after{content:none}.zl .ck>span{opacity:.5;pointer-events:none;display:flex}.zl .ck input:checked+span{opacity:1}
+.einzeln{display:grid}.einzeln .ck{border-top:1px solid var(--linie);min-height:52px}
+/* Bosse */
+table{width:100%;border-collapse:collapse;text-align:left}thead{display:none}tr{display:block;padding:14px 0;border-top:1px solid var(--linie)}tbody th,td{display:block;font-weight:400;padding:1px 0}tbody th{font-weight:700;font-size:1.1rem}td:before{content:attr(data-l);color:var(--leise)}
+/* Zeichnungen */
+.t{font:400 13px Sora,sans-serif;fill:var(--tinte)}.t.fett{font-weight:700}.t.leise{fill:var(--leise)}.t.dunkel{fill:#04252d}.t.heisst{font-weight:700;fill:var(--heiss)}
+.weg{fill:none;stroke:var(--link);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.weg.heiss{stroke:var(--heiss)}.gestr{stroke-dasharray:6 7}
+.linie{fill:none;stroke:var(--linie);stroke-width:1.5}.gang{stroke:var(--messing);stroke-width:9;fill:none}.keller{stroke-dasharray:9 7}.torh{fill:var(--akz)}.kammer{fill:var(--bg);stroke:var(--messing);stroke-width:3}
+.teer{fill:light-dark(#8ea6ab,#33545d)}.mittel{fill:none;stroke:#fff;stroke-width:3;stroke-dasharray:12 12}.sperre{stroke:#ef6a3a;stroke-width:8;stroke-dasharray:14 6;fill:none}.rampe{stroke:var(--messing);stroke-width:9;fill:none}.schild{fill:#ffd84a}.mast{stroke:var(--leise);stroke-width:5}
+.erde{fill:light-dark(#c9b48f,#5b4931)}.lava{fill:#f07b35}.gegner{fill:light-dark(#4b6a50,#93bd98)}.ziel{fill:var(--heiss)}.holz{fill:light-dark(#83582f,#b98654)}
+.rohr{fill:none;stroke:light-dark(#b2d0d0,#1d5967);stroke-width:24;stroke-linejoin:round;stroke-linecap:round}.metall{stroke:var(--leise);stroke-width:9}.stufen{fill:none;stroke:var(--leise);stroke-width:5;stroke-dasharray:14 9}.umriss{fill:var(--feld);stroke:var(--tinte);stroke-width:2;stroke-dasharray:5 4}.gruenp{fill:#4cc977}
+.sprung{fill:none;stroke:var(--link);stroke-width:3}.dreiz{fill:none;stroke:var(--heiss);stroke-width:3}
+.arena{fill:var(--bg);stroke:var(--linie);stroke-width:2}.eis{fill:none;stroke:#5fb7d6;stroke-width:10;stroke-dasharray:9 5}.luecke{fill:var(--bg)}.gegnerk{fill:var(--heiss)}.schatten{fill:var(--tinte);opacity:.4}
+.platte{fill:var(--leise)}.pan{fill:var(--link)}.paus{fill:none;stroke:var(--linie);stroke-width:2;stroke-dasharray:4 4}.mech{fill:light-dark(#8ba9ae,#4a6d77);stroke:var(--tinte);stroke-width:2}.gelbp{fill:#ffd84a;stroke:#04252d;stroke-width:1.5}
+.loch{fill:light-dark(#08262d,#000);stroke:var(--leise);stroke-width:2}.strahl{fill:none;stroke:#f07b35;stroke-width:5}.strahl.duenn{stroke-width:2.500}.maske1{fill:#4cc977}.maske2{fill:#ef4e4e}
+@media(min-width:640px){.tasten,.zwei.gleich{grid-template-columns:1fr 1fr}#ubest li{grid-template-columns:1fr 90px 110px auto}
+ table{display:table}td:before{content:none}thead{display:table-header-group}tr{display:table-row}th,td,tbody th{display:table-cell;padding:13px 16px 13px 0;border-top:1px solid var(--linie);vertical-align:top}thead th{border:0;color:var(--leise);font-size:15px}}
+@media(min-width:800px){#held{aspect-ratio:1200/680}}
+@media(min-width:900px){.zwei:not(.gleich){grid-template-columns:1fr 440px;gap:48px;align-items:start}.zwei:not(.gleich) figure{margin:0}
+ #achse{display:grid;grid-template-columns:repeat(5,1fr);gap:26px 0}#achse li{display:block;padding:0 14px 0 0}#achse li:not(:last-child):before{left:80px;right:0;width:auto;top:44px;height:4px;bottom:auto}#achse li:nth-child(5):before{right:14px}#achse .scheibe{width:92px}#achse a{display:flex}
+ .ort{grid-template-columns:104px minmax(0,1fr) 300px;gap:4px 30px;padding:42px 0}.ort>.rad{grid-row:1/3;align-self:start;height:100%}.ort .rad .scheibe{position:sticky;top:80px}.titel{grid-column:2}.titel h3{font-size:2.1rem}.tafel{grid-column:3;grid-row:1/3}.text{grid-column:2;margin-top:10px}
+ .ort>.rad:before{content:"";position:absolute;left:50px;top:0;bottom:0;width:4px;background:var(--linie)}.ort{border:0!important}
+ #uhrinhalt{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}#uhrinhalt .lead,.bestzeiten{grid-column:1/-1}.ziffern{font-size:5.6rem}
+ .stand{grid-template-columns:auto 1fr}.matrix{columns:2;column-gap:48px}.matrix>div{break-inside:avoid;padding-top:1px}}
+@media(min-width:1000px){#held{aspect-ratio:auto;height:min(56vw,82vh)}.kopf{position:absolute;left:max(24px,calc(50% - 564px));top:50%;transform:translateY(-54%);width:34vw;max-width:480px;padding:0}h1{font-size:clamp(3.4rem,5.6vw,5.4rem)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
