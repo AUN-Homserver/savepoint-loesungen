@@ -1,0 +1,159 @@
+{
+  "titel": "Crash Bandicoot",
+  "untertitel": "Der Zorn des Cortex",
+  "plattform": "Playstation 2",
+  "farbe": "#ffc4a3",
+  "grund": "#150f3d",
+  "schrift": "schriften/chango-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "arctic",
+      "name": "Arctic Antics"
+    },
+    {
+      "id": "tornado",
+      "name": "Tornado Alley"
+    },
+    {
+      "id": "bamboozled",
+      "name": "Bamboozled"
+    },
+    {
+      "id": "wizards",
+      "name": "Wizards and Lizards"
+    },
+    {
+      "id": "compactor",
+      "name": "Compactor Reactor"
+    },
+    {
+      "id": "rokko",
+      "name": "Rumble in the Roks"
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle Rumble"
+    },
+    {
+      "id": "seashell",
+      "name": "Sea Shell Shenanigans"
+    },
+    {
+      "id": "banzai",
+      "name": "Banzai Bonsai"
+    },
+    {
+      "id": "sinking",
+      "name": "That Sinking Feeling"
+    },
+    {
+      "id": "h2ohno",
+      "name": "H2 Oh No"
+    },
+    {
+      "id": "wawa",
+      "name": "Drain Damage"
+    },
+    {
+      "id": "gauntlet",
+      "name": "The Gauntlet"
+    },
+    {
+      "id": "tsunami",
+      "name": "Tsunami"
+    },
+    {
+      "id": "smokey",
+      "name": "Smokey and the Bandicoot"
+    },
+    {
+      "id": "eskimo",
+      "name": "Eskimo Roll"
+    },
+    {
+      "id": "fahrenheit",
+      "name": "Fahrenheit Frenzy"
+    },
+    {
+      "id": "pyro",
+      "name": "Crashes to Ashes"
+    },
+    {
+      "id": "avalanche",
+      "name": "Avalanche"
+    },
+    {
+      "id": "droidvoid",
+      "name": "Droid Void"
+    },
+    {
+      "id": "crashteroids",
+      "name": "Crashteroids"
+    },
+    {
+      "id": "coral",
+      "name": "Coral Canyon"
+    },
+    {
+      "id": "weathering",
+      "name": "Weathering Heights"
+    },
+    {
+      "id": "lolo",
+      "name": "Atmospheric Pressure"
+    },
+    {
+      "id": "crashburn",
+      "name": "Crash and Burn"
+    },
+    {
+      "id": "goldrush",
+      "name": "Gold Rush"
+    },
+    {
+      "id": "medieval",
+      "name": "Medieval Madness"
+    },
+    {
+      "id": "crateballs",
+      "name": "Crate Balls of Fire"
+    },
+    {
+      "id": "cortexvortex",
+      "name": "Cortex Vortex"
+    },
+    {
+      "id": "crunchtime",
+      "name": "Crunch Time"
+    },
+    {
+      "id": "rueckrunde",
+      "name": "Rückrunde durch die alten Räume"
+    },
+    {
+      "id": "knighttime",
+      "name": "Knight Time"
+    },
+    {
+      "id": "ghosttown",
+      "name": "Ghost Town"
+    },
+    {
+      "id": "icestation",
+      "name": "Ice Station Bandicoot"
+    },
+    {
+      "id": "solarbowler",
+      "name": "Solar Bowler"
+    },
+    {
+      "id": "forceofnature",
+      "name": "Force of Nature"
+    },
+    {
+      "id": "wahresende",
+      "name": "Crunch Time zum zweiten Mal"
+    }
+  ]
+}
