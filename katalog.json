@@ -57,6 +57,17 @@
    "paket": "pakete/ff9-624d850d67b0be0e.json"
   },
   {
+   "id": "kh1",
+   "titel": "Kingdom Hearts",
+   "untertitel": "",
+   "plattform": "Playstation 2",
+   "farbe": "#ffb59f",
+   "grund": "#331129",
+   "stationen": 48,
+   "pruefsumme": "397b1253a99ecddbc2c820222793e60891a2bb9c767710f7a3bd2782f96aef63",
+   "paket": "pakete/kh1-397b1253a99ecddb.json"
+  },
+  {
    "id": "legaia",
    "titel": "Legend of Legaia",
    "plattform": "PlayStation",
