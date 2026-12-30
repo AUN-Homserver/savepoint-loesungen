@@ -1,0 +1,255 @@
+{
+  "titel": "Crash Tag Team Racing",
+  "untertitel": "",
+  "plattform": "Playstation 2",
+  "farbe": "#ff9ecb",
+  "grund": "#1c1138",
+  "schrift": "schriften/rammetto-one-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "auftakt",
+      "name": "Von Clutchs Schloss und die ersten Runden"
+    },
+    {
+      "id": "ersterstein",
+      "name": "Der erste Kraft-Edelstein"
+    },
+    {
+      "id": "midwayrunde",
+      "name": "Midway: der erste Rundgang"
+    },
+    {
+      "id": "inselankunft",
+      "name": "Ankunft am Piratenschiff"
+    },
+    {
+      "id": "tikiturbo",
+      "name": "Tiki Turbo"
+    },
+    {
+      "id": "piratenschiff",
+      "name": "Auf dem Piratenschiff"
+    },
+    {
+      "id": "pirates",
+      "name": "Pirates of the Carburetor"
+    },
+    {
+      "id": "jungle",
+      "name": "Hochweg und Jungle Rumble"
+    },
+    {
+      "id": "cortexplatz",
+      "name": "Zahnräder, Sprungplatte und Cortex"
+    },
+    {
+      "id": "hoehle",
+      "name": "Höhle, Schlüssel und erste Abkürzung"
+    },
+    {
+      "id": "neofu",
+      "name": "Ninja-Kostüm für Cortex"
+    },
+    {
+      "id": "deepsea",
+      "name": "Deep Sea Driving"
+    },
+    {
+      "id": "inselstein",
+      "name": "Zweiter Kraft-Edelstein"
+    },
+    {
+      "id": "inselhuhn",
+      "name": "Hühnerjagd auf Mystery Island"
+    },
+    {
+      "id": "midwayzwei",
+      "name": "Midway: Stufe 1 fertig machen"
+    },
+    {
+      "id": "schlosshof",
+      "name": "Schlosshof und Balkone"
+    },
+    {
+      "id": "kaesetopf",
+      "name": "Käsetopf und zweite Abkürzung"
+    },
+    {
+      "id": "onceuponatire",
+      "name": "Once Upon a Tire"
+    },
+    {
+      "id": "beanstalk",
+      "name": "Track and the Beanstalk"
+    },
+    {
+      "id": "dunkleseite",
+      "name": "Die dunkle Seite"
+    },
+    {
+      "id": "hardlyever",
+      "name": "Stuntarena Hardly Ever Land"
+    },
+    {
+      "id": "schlossdach",
+      "name": "Oben am Schloss"
+    },
+    {
+      "id": "evilocity",
+      "name": "Evilocity"
+    },
+    {
+      "id": "schlossstein",
+      "name": "Dritter Kraft-Edelstein"
+    },
+    {
+      "id": "schlosshuhn",
+      "name": "Hühnerjagd in Happily Ever Faster"
+    },
+    {
+      "id": "midwaydrei",
+      "name": "Midway: Stufe 2 ausliefern"
+    },
+    {
+      "id": "dschungel",
+      "name": "Dschungel und Schlangenkopf"
+    },
+    {
+      "id": "fluss",
+      "name": "Steg und Fluss"
+    },
+    {
+      "id": "fossilfuel",
+      "name": "Fossil Fuel Injection"
+    },
+    {
+      "id": "gletscher",
+      "name": "Yetis und Gletscher"
+    },
+    {
+      "id": "vulkan",
+      "name": "Vulkan und dritte Abkürzung"
+    },
+    {
+      "id": "ninasjob",
+      "name": "Ninas neuer Job"
+    },
+    {
+      "id": "extinction",
+      "name": "Extinction Party"
+    },
+    {
+      "id": "labrea",
+      "name": "Labrea Car Pits"
+    },
+    {
+      "id": "tireandice",
+      "name": "Tire & Ice"
+    },
+    {
+      "id": "vulkanstein",
+      "name": "Vierter Kraft-Edelstein"
+    },
+    {
+      "id": "dinohuhn",
+      "name": "Hühnerjagd in Tyrannosaurus Wrecks"
+    },
+    {
+      "id": "midwayvier",
+      "name": "Midway: Stufe 3"
+    },
+    {
+      "id": "waffen",
+      "name": "Midway: Waffen verstärken"
+    },
+    {
+      "id": "markt",
+      "name": "Eingang und Markt"
+    },
+    {
+      "id": "armbrust",
+      "name": "Über den Säulen zur Armbrust"
+    },
+    {
+      "id": "tempel",
+      "name": "Tempel, Gitter und Mauerkronen"
+    },
+    {
+      "id": "mummymash",
+      "name": "Mummy Mash und Mr. Crunch"
+    },
+    {
+      "id": "labyrinth",
+      "name": "Fallende Böden und vierte Abkürzung"
+    },
+    {
+      "id": "deadheat",
+      "name": "Dead Heat"
+    },
+    {
+      "id": "mummies",
+      "name": "Crash Test Mummies"
+    },
+    {
+      "id": "pyramidpass",
+      "name": "Pyramid Pass"
+    },
+    {
+      "id": "sphinxstein",
+      "name": "Fünfter Kraft-Edelstein"
+    },
+    {
+      "id": "tempelhuhn",
+      "name": "Hühnerjagd in Tomb Town"
+    },
+    {
+      "id": "eingangshalle",
+      "name": "Eingangshalle der Station"
+    },
+    {
+      "id": "rings",
+      "name": "Rings of Uranus"
+    },
+    {
+      "id": "stachelkugeln",
+      "name": "Grüne Stachelkugeln und fünfte Abkürzung"
+    },
+    {
+      "id": "mine",
+      "name": "Uranus’ Mine"
+    },
+    {
+      "id": "astrolanes",
+      "name": "Astro Lanes"
+    },
+    {
+      "id": "obergeschoss",
+      "name": "Das Obergeschoss"
+    },
+    {
+      "id": "jellyfish",
+      "name": "Jellyfish Smack und Raketenwäscher"
+    },
+    {
+      "id": "craters",
+      "name": "Craters on Uranus"
+    },
+    {
+      "id": "spacestunts",
+      "name": "Stuntarena Space Stunts"
+    },
+    {
+      "id": "finale",
+      "name": "Finale: die letzte Sprungplatte"
+    },
+    {
+      "id": "raumhuhn",
+      "name": "Hühnerjagd in Astro Land"
+    },
+    {
+      "id": "aufraeumen",
+      "name": "Aufräumen bis 100 %"
+    }
+  ]
+}
