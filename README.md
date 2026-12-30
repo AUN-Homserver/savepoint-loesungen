@@ -4,6 +4,7 @@ Deutsche Komplettlösungen für das Spieleregal Savepoint. Jede hat ihr eigenes 
 
 | Spiel | Ordner |
 |---|---|
+| Baphomets Fluch: Der schlafende Drache | `bf3` |
 | Final Fantasy IV (Anthology) | `ff4` |
 | Final Fantasy V (Anthology) | `ff5` |
 | Final Fantasy IX | `ff9` |

@@ -1,0 +1,187 @@
+{
+  "titel": "Baphomets Fluch - Der schlafende Drache",
+  "untertitel": "",
+  "plattform": "Playstation 2",
+  "farbe": "#cfe58a",
+  "grund": "#0f2f29",
+  "schrift": "schriften/almendra-latin-700-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "flugzeug",
+      "name": "Im abgestürzten Flugzeug"
+    },
+    {
+      "id": "steilwand",
+      "name": "Die Steilwand"
+    },
+    {
+      "id": "balkon",
+      "name": "Über die Balkone zu Vernon"
+    },
+    {
+      "id": "vernon",
+      "name": "Vernons Wohnung"
+    },
+    {
+      "id": "strasse",
+      "name": "Zeugen auf der Straße"
+    },
+    {
+      "id": "hoehle",
+      "name": "Cholmondeleys Labor"
+    },
+    {
+      "id": "drachenkopf",
+      "name": "Der steinerne Drachenkopf"
+    },
+    {
+      "id": "dorf",
+      "name": "Glastonbury und der falsche Dichter"
+    },
+    {
+      "id": "scheune",
+      "name": "Die brennende Scheune"
+    },
+    {
+      "id": "geburtstag",
+      "name": "Vernons Safe"
+    },
+    {
+      "id": "nachricht",
+      "name": "Vernons Botschaft"
+    },
+    {
+      "id": "geruest",
+      "name": "Das Gerüst gegenüber"
+    },
+    {
+      "id": "foyer",
+      "name": "Hinter dem Popcornstand"
+    },
+    {
+      "id": "hinterhof",
+      "name": "Durch das Buchlager"
+    },
+    {
+      "id": "buchlager",
+      "name": "Kisten im Dunkeln"
+    },
+    {
+      "id": "schnuerboden",
+      "name": "Nico von der Bühne holen"
+    },
+    {
+      "id": "tresor",
+      "name": "Der Tresor in der Garderobe"
+    },
+    {
+      "id": "omega",
+      "name": "Der Omega-Stein"
+    },
+    {
+      "id": "tempeltor",
+      "name": "Das Tempeltor"
+    },
+    {
+      "id": "stacheln",
+      "name": "Der Gang der Stacheln"
+    },
+    {
+      "id": "bodenplatten",
+      "name": "Die Bodenplatten"
+    },
+    {
+      "id": "steinbruecke",
+      "name": "Die wippende Brücke"
+    },
+    {
+      "id": "maschinen",
+      "name": "Die vier Maschinenteile"
+    },
+    {
+      "id": "kristalle",
+      "name": "Der Kristallraum"
+    },
+    {
+      "id": "alpha",
+      "name": "Der Alpha-Stein"
+    },
+    {
+      "id": "flapsbuero",
+      "name": "Zurück ins Theater"
+    },
+    {
+      "id": "burgtor",
+      "name": "An der Wache vorbei"
+    },
+    {
+      "id": "burgmauer",
+      "name": "Über die Mauern zum Parkplatz"
+    },
+    {
+      "id": "parkplatz",
+      "name": "Jeep und Fernbedienung"
+    },
+    {
+      "id": "verkleidung",
+      "name": "Nico wird Petra"
+    },
+    {
+      "id": "daecher",
+      "name": "George auf den Dächern"
+    },
+    {
+      "id": "burgkarte",
+      "name": "Eine Karte für Petra"
+    },
+    {
+      "id": "waschkueche",
+      "name": "Mit dem Wäschewagen durch die Tür"
+    },
+    {
+      "id": "verlies",
+      "name": "Brunos Verlies"
+    },
+    {
+      "id": "pissoir",
+      "name": "Montfaucon: Seil und Schlüssel"
+    },
+    {
+      "id": "katakomben",
+      "name": "Die Mikrowellenfalle"
+    },
+    {
+      "id": "weinregal",
+      "name": "Das Weinregal"
+    },
+    {
+      "id": "kirche",
+      "name": "Ein Uhr drei"
+    },
+    {
+      "id": "satellit",
+      "name": "Drei Steine auf der Karte"
+    },
+    {
+      "id": "ruinen",
+      "name": "Die Ruinen am Nil"
+    },
+    {
+      "id": "anubis",
+      "name": "Die Prüfungen des Anubis"
+    },
+    {
+      "id": "armillarium",
+      "name": "Das Armillarium"
+    },
+    {
+      "id": "hofmauer",
+      "name": "Die letzten Kisten"
+    },
+    {
+      "id": "drache",
+      "name": "Das Schwert und der Drache"
+    }
+  ]
+}
