@@ -1,6 +1,16 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>AUN-Homserver/ci-templates"],
+  "description": "Eigenständig statt über AUN-Homserver/ci-templates: Dieses Repo ist öffentlich, die Vorgabe dort privat und für Renovate von hier aus nicht lesbar",
+  "extends": ["config:recommended", ":semanticCommits", ":dependencyDashboard"],
+  "timezone": "Europe/Berlin",
+  "schedule": ["* * * * 0,6"],
+  "labels": ["dependencies"],
+  "platformAutomerge": true,
+  "lockFileMaintenance": {
+    "enabled": true,
+    "automerge": true,
+    "schedule": ["* 0-5 1 * *"]
+  },
   "customManagers": [
     {
       "customType": "regex",
@@ -11,6 +21,28 @@
     }
   ],
   "packageRules": [
+    {
+      "description": "Kleine Updates der Entwicklungspakete in einem PR",
+      "matchDepTypes": ["devDependencies"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "devDependencies (non-major)",
+      "groupSlug": "dev-dependencies-non-major"
+    },
+    {
+      "matchManagers": ["github-actions"],
+      "groupName": "GitHub Actions",
+      "groupSlug": "github-actions"
+    },
+    {
+      "description": "Kleine Updates nach grüner Prüfung selbst übernehmen",
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "automerge": true
+    },
+    {
+      "description": "Große Versionssprünge entscheidet immer ein Mensch",
+      "matchUpdateTypes": ["major"],
+      "automerge": false
+    },
     {
       "description": "Neue Savepoint-Versionen gleich prüfen statt erst am Wochenende",
       "matchDepNames": ["ghcr.io/aun-homserver/savepoint"],
