@@ -57,6 +57,17 @@
    "paket": "pakete/crashbash-5fd9494426ae2718.json"
   },
   {
+   "id": "crashmom",
+   "titel": "Crash",
+   "untertitel": "Mind over Mutant",
+   "plattform": "Playstation 2",
+   "farbe": "#c9c4ff",
+   "grund": "#3a0d20",
+   "stationen": 34,
+   "pruefsumme": "e266de3092b1bafc3af6efc155327500f50c363473b16bb4d93a5c99293baf6c",
+   "paket": "pakete/crashmom-e266de3092b1bafc.json"
+  },
+  {
    "id": "crashnk",
    "titel": "Crash Nitro Kart",
    "untertitel": "",
