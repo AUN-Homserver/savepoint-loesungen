@@ -1,0 +1,155 @@
+{
+  "titel": "Crash Bash",
+  "untertitel": "",
+  "plattform": "Playstation",
+  "farbe": "#9dffb0",
+  "grund": "#0d2412",
+  "schrift": "schriften/bungee-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "crashball",
+      "name": "Crashball"
+    },
+    {
+      "id": "polarpanic",
+      "name": "Polar Panic"
+    },
+    {
+      "id": "pogopainter",
+      "name": "Pogo Painter"
+    },
+    {
+      "id": "junglebash",
+      "name": "Jungle Bash"
+    },
+    {
+      "id": "papupummel",
+      "name": "Papu Pummel"
+    },
+    {
+      "id": "beachball",
+      "name": "Beach Ball"
+    },
+    {
+      "id": "tiltpanic",
+      "name": "Tilt Panic"
+    },
+    {
+      "id": "pogoagogo",
+      "name": "Pogo-a-Gogo"
+    },
+    {
+      "id": "spacebash",
+      "name": "Space Bash"
+    },
+    {
+      "id": "desertfox",
+      "name": "Desert Fox"
+    },
+    {
+      "id": "bearminator",
+      "name": "Bearminator"
+    },
+    {
+      "id": "nballism",
+      "name": "N. Ballism"
+    },
+    {
+      "id": "meltpanic",
+      "name": "Melt Panic"
+    },
+    {
+      "id": "elpogoloco",
+      "name": "El Pogo Loco"
+    },
+    {
+      "id": "snowbash",
+      "name": "Snow Bash"
+    },
+    {
+      "id": "metalfox",
+      "name": "Metal Fox"
+    },
+    {
+      "id": "dotdash",
+      "name": "Dot Dash"
+    },
+    {
+      "id": "bigbadfox",
+      "name": "Big Bad Fox"
+    },
+    {
+      "id": "skyballs",
+      "name": "Sky Balls"
+    },
+    {
+      "id": "manicpanic",
+      "name": "Manic Panic"
+    },
+    {
+      "id": "pogopadlock",
+      "name": "Pogo Padlock"
+    },
+    {
+      "id": "drainbash",
+      "name": "Drain Bash"
+    },
+    {
+      "id": "junglefox",
+      "name": "Jungle Fox"
+    },
+    {
+      "id": "toxicdash",
+      "name": "Toxic Dash"
+    },
+    {
+      "id": "ringding",
+      "name": "Ring Ding"
+    },
+    {
+      "id": "oxideride",
+      "name": "Oxide Ride"
+    },
+    {
+      "id": "tiebreaker",
+      "name": "Tie Breaker"
+    },
+    {
+      "id": "goldrunde",
+      "name": "Goldrunde: die ersten 17"
+    },
+    {
+      "id": "splashdash",
+      "name": "Splash Dash"
+    },
+    {
+      "id": "dragondrop",
+      "name": "Dragon Drop"
+    },
+    {
+      "id": "goldrunde2",
+      "name": "Goldrunde: auf 21"
+    },
+    {
+      "id": "malletmash",
+      "name": "Mallet Mash"
+    },
+    {
+      "id": "swampfox",
+      "name": "Swamp Fox"
+    },
+    {
+      "id": "kegkaboom",
+      "name": "Keg Kaboom"
+    },
+    {
+      "id": "dantesdash",
+      "name": "Dante’s Dash"
+    },
+    {
+      "id": "platinrunde",
+      "name": "Platinrunde: bis 200 %"
+    }
+  ]
+}
