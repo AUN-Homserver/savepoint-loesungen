@@ -35,6 +35,17 @@
    "paket": "pakete/ff5-213c6964e5ffaef1.json"
   },
   {
+   "id": "ff9",
+   "titel": "Final Fantasy IX",
+   "untertitel": "",
+   "plattform": "Playstation",
+   "farbe": "#f7d774",
+   "grund": "#2f0d1b",
+   "stationen": 48,
+   "pruefsumme": "624d850d67b0be0e9316cdfbc14c97337fbc4ec5e58d2792fe0d985ab94d9b4d",
+   "paket": "pakete/ff9-624d850d67b0be0e.json"
+  },
+  {
    "id": "legaia",
    "titel": "Legend of Legaia",
    "plattform": "PlayStation",
