@@ -1,0 +1,6 @@
+/* Lokale Schriften statt Google Fonts, Lizenz: SIL Open Font License, siehe *-LIZENZ.txt */
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-display:swap;font-weight:400;src:url(alegreya-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-display:swap;font-weight:500;src:url(alegreya-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-display:swap;font-weight:700;src:url(alegreya-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-display:swap;font-weight:800;src:url(alegreya-sans-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Metamorphous";font-style:normal;font-display:swap;font-weight:400;src:url(metamorphous-latin-400-normal.woff2) format("woff2")}

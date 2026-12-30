@@ -1,0 +1,211 @@
+{
+  "titel": "The Legend of Spyro - A New Beginning",
+  "untertitel": "",
+  "plattform": "Playstation 2",
+  "farbe": "#d6ee72",
+  "grund": "#1d0d28",
+  "schrift": "schriften/metamorphous-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "sumpfpfad",
+      "name": "Sparx hinterher"
+    },
+    {
+      "id": "schlangenhoehle",
+      "name": "Schlangenhöhle und Überfall"
+    },
+    {
+      "id": "pilzpfad",
+      "name": "Der Pilzpfad"
+    },
+    {
+      "id": "dornenteich",
+      "name": "Über die Dornen"
+    },
+    {
+      "id": "statuen",
+      "name": "Vier Statuen für Ignitus"
+    },
+    {
+      "id": "tempeltunnel",
+      "name": "Tunnel zum Drachentempel"
+    },
+    {
+      "id": "feuerdojo",
+      "name": "Dojo: Feuer"
+    },
+    {
+      "id": "ersterflug",
+      "name": "Erster Flug"
+    },
+    {
+      "id": "katapult",
+      "name": "Das erste Katapult"
+    },
+    {
+      "id": "eisfestung",
+      "name": "In die Eisfestung"
+    },
+    {
+      "id": "elektroturm",
+      "name": "Der Turm und der Elektro-Atem"
+    },
+    {
+      "id": "fasshof",
+      "name": "Fässer und Dreadwings"
+    },
+    {
+      "id": "eiszapfengang",
+      "name": "Gang der Eiszapfen"
+    },
+    {
+      "id": "kesselraeume",
+      "name": "Kesselräume"
+    },
+    {
+      "id": "dreadwingplatz",
+      "name": "Brücke und Dreadwing-Platz"
+    },
+    {
+      "id": "eiskoenig",
+      "name": "Boss: Ice King"
+    },
+    {
+      "id": "elektrodojo",
+      "name": "Dojo: Elektro"
+    },
+    {
+      "id": "totems",
+      "name": "Drei Totems und Kane"
+    },
+    {
+      "id": "wippe",
+      "name": "Wippe und Blattgruben"
+    },
+    {
+      "id": "haengebruecken",
+      "name": "Hängebrücken"
+    },
+    {
+      "id": "inselkette",
+      "name": "Grüne Barriere und Inselkette"
+    },
+    {
+      "id": "wasserraeder",
+      "name": "Die drei Wasserräder"
+    },
+    {
+      "id": "eisatem",
+      "name": "Der Eis-Atem"
+    },
+    {
+      "id": "pyramide",
+      "name": "Pyramide und Steinkugeln"
+    },
+    {
+      "id": "schiff",
+      "name": "Überfahrt"
+    },
+    {
+      "id": "schwingstaemme",
+      "name": "Schwingende Stämme"
+    },
+    {
+      "id": "steinwaechter",
+      "name": "Boss: Stone Sentinel"
+    },
+    {
+      "id": "eisdojo",
+      "name": "Dojo: Eis"
+    },
+    {
+      "id": "molenhoehle",
+      "name": "Mole-Yairs Bitte"
+    },
+    {
+      "id": "lavagruben",
+      "name": "Lavagruben"
+    },
+    {
+      "id": "torhebel",
+      "name": "Drei Hebel am großen Tor"
+    },
+    {
+      "id": "lorenjagd",
+      "name": "Lorenjagd"
+    },
+    {
+      "id": "gleise",
+      "name": "Gegen den Verkehr"
+    },
+    {
+      "id": "exhumor",
+      "name": "Fünf Käfige für Exhumor"
+    },
+    {
+      "id": "dampfpfad",
+      "name": "Dampfpfad"
+    },
+    {
+      "id": "ringbahn",
+      "name": "Käferhalle und Ringbahn"
+    },
+    {
+      "id": "steam",
+      "name": "Boss: Steam"
+    },
+    {
+      "id": "flucht",
+      "name": "Flucht vor Cynder"
+    },
+    {
+      "id": "erddojo",
+      "name": "Dojo: Erde"
+    },
+    {
+      "id": "sturmtor",
+      "name": "Das Sturmtor"
+    },
+    {
+      "id": "laserhalle",
+      "name": "Laser und Kristallstufen"
+    },
+    {
+      "id": "kristallbrutes",
+      "name": "Crystal Brutes"
+    },
+    {
+      "id": "aufzug",
+      "name": "Aufzug und Conduits"
+    },
+    {
+      "id": "sturmplattformen",
+      "name": "Plattformen im Sturm"
+    },
+    {
+      "id": "teslatuerme",
+      "name": "Tesla-Türme"
+    },
+    {
+      "id": "stromkoenig",
+      "name": "Boss: Electric King"
+    },
+    {
+      "id": "festungslift",
+      "name": "Der Festungslift"
+    },
+    {
+      "id": "cynder",
+      "name": "Boss: Cynder"
+    },
+    {
+      "id": "convexity",
+      "name": "Convexity"
+    },
+    {
+      "id": "finale",
+      "name": "Letzter Kampf"
+    }
+  ]
+}
