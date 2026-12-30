@@ -57,6 +57,17 @@
    "paket": "pakete/ff9-624d850d67b0be0e.json"
   },
   {
+   "id": "grandia2",
+   "titel": "Grandia 2",
+   "untertitel": "",
+   "plattform": "Playstation 2",
+   "farbe": "#a9d8f2",
+   "grund": "#101839",
+   "stationen": 48,
+   "pruefsumme": "4def906782e28556ca78dc650500c50b342c22a54b18b37a57903c47d7b1c186",
+   "paket": "pakete/grandia2-4def906782e28556.json"
+  },
+  {
    "id": "kh1",
    "titel": "Kingdom Hearts",
    "untertitel": "",
