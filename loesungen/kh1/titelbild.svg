@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Abendrot über dem Meer: Steinstufen führen zu einer einzelnen offenen Tür auf einer kleinen Insel, aus der helles Licht fällt">
+<rect width="1200" height="680" fill="#f28d78"/>
+<path d="M0 0H1200V150Q900 210 600 150T0 170Z" fill="#e8746b"/>
+<path d="M0 0H1200V62Q940 112 640 60T0 78Z" fill="#d95f63"/>
+<circle cx="860" cy="330" r="236" fill="#f7a78d"/><circle cx="860" cy="330" r="190" fill="#fdd0ae"/>
+<g fill="#fff0dd"><path d="M640 92l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM1090 118l6 15 15 6-15 6-6 15-6-15-15-6 15-6zM1030 60l4 9 9 4-9 4-4 9-4-9-9-4 9-4zM706 48l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M1096 139L1186 78L1100 149ZM644 110L560 66L638 118Z" opacity=".6"/></g>
+<path d="M0 392Q70 372 130 390Q190 356 262 386Q330 372 390 398H1200V470H0Z" fill="#f7a78d"/>
+<path d="M980 410Q1050 372 1120 396Q1170 384 1200 398V470H960Z" fill="#e8746b"/>
+<rect y="448" width="1200" height="232" fill="#7d2f4b"/>
+<path d="M690 448H1030L1090 680H620Z" fill="#c9596080"/>
+<path d="M752 448H968L1004 680H700Z" fill="#fdd0ae" opacity=".55"/>
+<path d="M0 520Q100 502 200 520T400 520T600 520T800 520T1000 520T1200 520V680H0Z" fill="#5b1f3c" opacity=".78"/>
+<path d="M0 590Q80 572 160 590T320 590T480 590T640 590T800 590T960 590T1120 590T1280 590V680H0Z" fill="#331129"/>
+<path d="M676 506Q730 452 800 446H930Q1008 454 1046 506Q960 530 860 530T676 506Z" fill="#331129"/>
+<path d="M700 500Q750 462 806 458H924Q984 464 1020 500Q940 486 860 486T700 500Z" fill="#7a8f5a"/>
+<path d="M782 462V272A78 78 0 0 1 938 272V462Z" fill="#331129"/>
+<path d="M798 462V274A62 62 0 0 1 922 274V462Z" fill="#fff6e6"/>
+<path d="M828 462V286A32 40 0 0 1 892 286V462Z" fill="#fff"/>
+<path d="M938 270L1000 236V478L938 462Z" fill="#8c3350"/><path d="M950 290L988 272V346L950 354ZM950 374L988 368V446L950 440Z" fill="#6d2440"/><circle cx="992" cy="362" r="5" fill="#fdd0ae"/>
+<path d="M798 462H922L968 530H752Z" fill="#fff0dd" opacity=".85"/>
+<g fill="#331129"><path d="M792 548H926L936 566H782ZM746 582H888L898 604H736ZM690 624H850L862 650H678Z"/></g>
+<g fill="#fdd0ae"><path d="M794 540H924L930 552H788ZM748 573H886L893 587H741ZM692 613H848L856 630H684Z"/></g>
+<g fill="none" stroke="#331129" stroke-width="5" stroke-linecap="round"><path d="M700 236q12-13 22 0q12-13 22 0M640 286q9-10 17 0q9-10 17 0M1040 250q10-11 19 0q10-11 19 0"/></g>
+</svg>

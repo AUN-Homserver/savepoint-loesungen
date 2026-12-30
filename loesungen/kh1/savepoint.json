@@ -1,0 +1,203 @@
+{
+  "titel": "Kingdom Hearts",
+  "untertitel": "",
+  "plattform": "Playstation 2",
+  "farbe": "#ffb59f",
+  "grund": "#331129",
+  "schrift": "schriften/berkshire-swash-latin-400-normal.woff2",
+  "titelmass": 1.03,
+  "stationen": [
+    {
+      "id": "erwachen",
+      "name": "Der Traum im Dunkeln"
+    },
+    {
+      "id": "strand",
+      "name": "Holz, Tuch und Seil"
+    },
+    {
+      "id": "floss",
+      "name": "Vorräte für das Floß"
+    },
+    {
+      "id": "sturm",
+      "name": "Die Nacht des Sturms"
+    },
+    {
+      "id": "ankunft",
+      "name": "Fremde Stadt"
+    },
+    {
+      "id": "ostdistrikt",
+      "name": "Die lebende Rüstung"
+    },
+    {
+      "id": "gericht",
+      "name": "Vor der Herzkönigin"
+    },
+    {
+      "id": "beweise",
+      "name": "Vier Beweise"
+    },
+    {
+      "id": "verhandlung",
+      "name": "Der Kurbelturm"
+    },
+    {
+      "id": "teeparty",
+      "name": "Kopfüber zum Stelzenknüppler"
+    },
+    {
+      "id": "zeltlager",
+      "name": "Sabor und die Dias"
+    },
+    {
+      "id": "gorillas",
+      "name": "Gorillas in Not"
+    },
+    {
+      "id": "clayton",
+      "name": "Clayton und der Unsichtbare"
+    },
+    {
+      "id": "training",
+      "name": "Phils Fässer"
+    },
+    {
+      "id": "vorrunde",
+      "name": "Cloud und Kerberos"
+    },
+    {
+      "id": "kanal",
+      "name": "Leon im Wasserkanal"
+    },
+    {
+      "id": "merlin",
+      "name": "Merlins Haus"
+    },
+    {
+      "id": "glocke",
+      "name": "Drei Glockenschläge"
+    },
+    {
+      "id": "stadtagrabah",
+      "name": "Schlösser in der Stadt"
+    },
+    {
+      "id": "tigerkopf",
+      "name": "Der Kopf im Sand"
+    },
+    {
+      "id": "hoehle",
+      "name": "Höhle der Wunder"
+    },
+    {
+      "id": "dschafar",
+      "name": "Dschafar"
+    },
+    {
+      "id": "bauch",
+      "name": "Durch den Wal"
+    },
+    {
+      "id": "magen",
+      "name": "Supersprung zum Magen"
+    },
+    {
+      "id": "dreizack",
+      "name": "Den Dreizacken nach"
+    },
+    {
+      "id": "wrack",
+      "name": "Im Wrack"
+    },
+    {
+      "id": "ursula",
+      "name": "Ursula"
+    },
+    {
+      "id": "labor",
+      "name": "Ein Herz aus dem Labor"
+    },
+    {
+      "id": "spielzimmer",
+      "name": "Oogies Haus"
+    },
+    {
+      "id": "oogie",
+      "name": "Oogie Boogie"
+    },
+    {
+      "id": "laderaum",
+      "name": "Gefangen im Laderaum"
+    },
+    {
+      "id": "hook",
+      "name": "Käpt’n Hook"
+    },
+    {
+      "id": "kaskade",
+      "name": "Nur mit dem Holzschwert"
+    },
+    {
+      "id": "wandelhalle",
+      "name": "Das Schwert kehrt zurück"
+    },
+    {
+      "id": "bibliothek",
+      "name": "Die Bibliothek"
+    },
+    {
+      "id": "embleme",
+      "name": "Vier Emblemteile"
+    },
+    {
+      "id": "aufzuege",
+      "name": "Aufzüge bis zur Kapelle"
+    },
+    {
+      "id": "malefiz",
+      "name": "Malefiz und der Drache"
+    },
+    {
+      "id": "dunklerriku",
+      "name": "Riku im Dunkeln"
+    },
+    {
+      "id": "kairi",
+      "name": "Kairis Glücksbringer"
+    },
+    {
+      "id": "behemoth",
+      "name": "Das letzte Schlüsselloch"
+    },
+    {
+      "id": "hundertmorgen",
+      "name": "Hundertmorgenwald"
+    },
+    {
+      "id": "pokale",
+      "name": "Pokale im Olymp"
+    },
+    {
+      "id": "superbosse",
+      "name": "Die drei Prüfungen"
+    },
+    {
+      "id": "kluft",
+      "name": "Die weiße Leere"
+    },
+    {
+      "id": "karzer",
+      "name": "Tor zu allen Welten"
+    },
+    {
+      "id": "finsterling",
+      "name": "Der Berg erwacht"
+    },
+    {
+      "id": "ansem",
+      "name": "Letzter Ruheort und Ansem"
+    }
+  ]
+}
