@@ -24,6 +24,83 @@
    "paket": "pakete/crash1-9bfc3e68e32e0a45.json"
   },
   {
+   "id": "crash2",
+   "titel": "Crash Bandicoot 2",
+   "untertitel": "Cortex Strikes Back",
+   "plattform": "Playstation",
+   "farbe": "#f5b5ff",
+   "grund": "#3a0f33",
+   "stationen": 37,
+   "pruefsumme": "2b2403547b0e1d780818051613f3495f0f5585eef508c0e4ccb1a900a949121f",
+   "paket": "pakete/crash2-2b2403547b0e1d78.json"
+  },
+  {
+   "id": "crash3",
+   "titel": "Crash Bandicoot 3",
+   "untertitel": "Warped",
+   "plattform": "Playstation",
+   "farbe": "#7fe3e0",
+   "grund": "#06303a",
+   "stationen": 41,
+   "pruefsumme": "47a27c9cb2bb7c1f18461cb532506066ade83088d224c0e5818013483320d944",
+   "paket": "pakete/crash3-47a27c9cb2bb7c1f.json"
+  },
+  {
+   "id": "crashbash",
+   "titel": "Crash Bash",
+   "untertitel": "",
+   "plattform": "Playstation",
+   "farbe": "#9dffb0",
+   "grund": "#0d2412",
+   "stationen": 36,
+   "pruefsumme": "5fd9494426ae27182f4cd9fa1d512680d0ed0b2a3d084c8e877dff086a41ce85",
+   "paket": "pakete/crashbash-5fd9494426ae2718.json"
+  },
+  {
+   "id": "crashnk",
+   "titel": "Crash Nitro Kart",
+   "untertitel": "",
+   "plattform": "Playstation 2",
+   "farbe": "#b8f27c",
+   "grund": "#052b22",
+   "stationen": 41,
+   "pruefsumme": "ac438f1d753bef78465d5aac443418f4a8c52e2073a5a91be9ec0029bca75f12",
+   "paket": "pakete/crashnk-ac438f1d753bef78.json"
+  },
+  {
+   "id": "crashtwin",
+   "titel": "Crash Twinsanity",
+   "untertitel": "",
+   "plattform": "Playstation 2",
+   "farbe": "#ffa1b8",
+   "grund": "#06263f",
+   "stationen": 42,
+   "pruefsumme": "db327dc7be962b0c49519589f51af320c0d98d510b04bde251a5386698702ce0",
+   "paket": "pakete/crashtwin-db327dc7be962b0c.json"
+  },
+  {
+   "id": "crashwoc",
+   "titel": "Crash Bandicoot",
+   "untertitel": "Der Zorn des Cortex",
+   "plattform": "Playstation 2",
+   "farbe": "#ffc4a3",
+   "grund": "#150f3d",
+   "stationen": 37,
+   "pruefsumme": "267f71c6def9e5d1ff0a5e5409a1a2671d8d6358f0477a864c491158b183d985",
+   "paket": "pakete/crashwoc-267f71c6def9e5d1.json"
+  },
+  {
+   "id": "ctr",
+   "titel": "Crash Team Racing",
+   "untertitel": "",
+   "plattform": "Playstation",
+   "farbe": "#ffe14a",
+   "grund": "#330f0a",
+   "stationen": 38,
+   "pruefsumme": "15e4196f1739962d85475b4cf4ded04724c7c0a472978bf87c7c629154dcaee0",
+   "paket": "pakete/ctr-15e4196f1739962d.json"
+  },
+  {
    "id": "dragoon",
    "titel": "The Legend of Dragoon",
    "untertitel": "",
