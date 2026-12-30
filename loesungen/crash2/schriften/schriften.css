@@ -1,0 +1,3 @@
+/* Lokale Schriften statt Google Fonts, Lizenz: SIL Open Font License, siehe *-LIZENZ.txt */
+@font-face{font-family:"Bowlby One";font-style:normal;font-display:swap;font-weight:400;src:url(bowlby-one-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Outfit";font-style:normal;font-display:swap;font-weight:100 900;src:url(outfit-latin-100-900-normal.woff2) format("woff2")}

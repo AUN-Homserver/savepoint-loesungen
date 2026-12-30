@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="600 70 520 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Großer leuchtender Kristall in einer Eishöhle, dahinter runde steinerne Portale">
+<rect width="1200" height="680" fill="#2a0b25"/>
+<path d="M430 680 520 250 640 110 860 60 1080 120 1200 260V680z" fill="#4a1742"/>
+<path d="M520 680 590 300 700 170 860 120 1030 180 1130 330 1200 560V680z" fill="#6b2560"/>
+<path d="M600 680 660 350 760 230 860 190 980 240 1060 370 1110 680z" fill="#8f3a80"/>
+<g fill="#3a0f33"><circle cx="640" cy="432" r="74"/><circle cx="1084" cy="432" r="74"/><circle cx="742" cy="270" r="52"/><circle cx="982" cy="270" r="52"/></g>
+<g fill="none" stroke="#a9c9dc" stroke-width="15"><circle cx="640" cy="432" r="70"/><circle cx="1084" cy="432" r="70"/></g>
+<g fill="none" stroke="#8fb2ca" stroke-width="11"><circle cx="742" cy="270" r="49"/><circle cx="982" cy="270" r="49"/></g>
+<g fill="none" stroke="#5d7f99" stroke-width="15" stroke-dasharray="4 40"><circle cx="640" cy="432" r="70"/><circle cx="1084" cy="432" r="70"/></g>
+<g fill="#7fe3ee"><circle cx="640" cy="432" r="46"/><circle cx="1084" cy="432" r="46"/><circle cx="742" cy="270" r="31"/><circle cx="982" cy="270" r="31"/></g>
+<g fill="#d5fbff"><circle cx="640" cy="432" r="22"/><circle cx="1084" cy="432" r="22"/><circle cx="742" cy="270" r="14"/><circle cx="982" cy="270" r="14"/></g>
+<path d="M0 0H1200V190L1172 92 1140 214 1106 84 1070 158 1030 62 985 132 946 48 900 96 862 40 812 104 770 50 724 142 684 60 640 190 596 74 548 132 506 60 452 118 400 52 340 96 280 44 200 82 120 38 50 74 0 40z" fill="#1c0719"/>
+<path d="M1126 160H1153L1140 214zM622 142H656L640 190zM706 106H742L724 142zM1056 124H1087L1070 158z" fill="#a9d8e6"/>
+<path d="M0 560 180 540 420 556 640 526 860 540 1080 522 1200 540V680H0z" fill="#bfe6f0"/>
+<path d="M0 600 260 580 520 604 760 580 1010 602 1200 584V680H0z" fill="#8fc6da"/>
+<path d="M760 560 860 536 960 560 930 640 860 668 790 640z" fill="#f3b0f5"/>
+<path d="M812 580 860 560 908 580 890 630 860 646 830 630z" fill="#ffe3ff"/>
+<path d="M700 560 724 470 752 556zM968 558 1000 480 1020 560z" fill="#e58be8"/>
+<path d="M724 470 752 556 730 560zM1000 480 1020 560 998 560z" fill="#b14fb8"/>
+<path d="M860 150 952 268 936 470 860 560 784 470 768 268z" fill="#e27be6"/>
+<path d="M860 150 768 268 838 292z" fill="#ffd9ff"/>
+<path d="M860 150 838 292 900 286z" fill="#fff"/>
+<path d="M860 150 900 286 952 268z" fill="#f5b5ff"/>
+<path d="M768 268 838 292 826 480 784 470z" fill="#f5b5ff"/>
+<path d="M838 292 900 286 892 486 826 480z" fill="#ffc9ff"/>
+<path d="M900 286 952 268 936 470 892 486z" fill="#c45bcb"/>
+<path d="M784 470 826 480 860 560z" fill="#c45bcb"/>
+<path d="M826 480 892 486 860 560z" fill="#e58be8"/>
+<path d="M892 486 936 470 860 560z" fill="#943a9e"/>
+<path d="M0 680V420L60 470 110 440 170 540 250 560 300 680z" fill="#1c0719"/>
+<path d="M1200 680V470L1160 520 1130 600 1090 640 1080 680z" fill="#1c0719"/>
+</svg>

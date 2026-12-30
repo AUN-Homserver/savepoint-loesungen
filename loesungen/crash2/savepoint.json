@@ -1,0 +1,159 @@
+{
+  "titel": "Crash Bandicoot 2",
+  "untertitel": "Cortex Strikes Back",
+  "plattform": "Playstation",
+  "farbe": "#f5b5ff",
+  "grund": "#3a0f33",
+  "schrift": "schriften/bowlby-one-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "intro",
+      "name": "Intro: Akku für Coco"
+    },
+    {
+      "id": "turtlewoods",
+      "name": "Turtle Woods"
+    },
+    {
+      "id": "snowgo",
+      "name": "Snow Go"
+    },
+    {
+      "id": "hangeight",
+      "name": "Hang Eight"
+    },
+    {
+      "id": "pits",
+      "name": "The Pits"
+    },
+    {
+      "id": "crashdash",
+      "name": "Crash Dash"
+    },
+    {
+      "id": "ripperroo",
+      "name": "Boss: Ripper Roo"
+    },
+    {
+      "id": "aircrash",
+      "name": "Air Crash"
+    },
+    {
+      "id": "snowgogeheim",
+      "name": "Snow Go: Geheimzugang"
+    },
+    {
+      "id": "snowbiz",
+      "name": "Snow Biz"
+    },
+    {
+      "id": "bearit",
+      "name": "Bear It"
+    },
+    {
+      "id": "crashcrush",
+      "name": "Crash Crush"
+    },
+    {
+      "id": "eeldeal",
+      "name": "The Eel Deal"
+    },
+    {
+      "id": "komodo",
+      "name": "Boss: Komodo Brothers"
+    },
+    {
+      "id": "plantfood",
+      "name": "Plant Food"
+    },
+    {
+      "id": "sewer",
+      "name": "Sewer or Later"
+    },
+    {
+      "id": "beardown",
+      "name": "Bear Down"
+    },
+    {
+      "id": "aircrashgeheim",
+      "name": "Air Crash: Geheimzugang"
+    },
+    {
+      "id": "roadtoruin",
+      "name": "Road to Ruin"
+    },
+    {
+      "id": "unbearable",
+      "name": "Un-Bearable"
+    },
+    {
+      "id": "totallybear",
+      "name": "Totally Bear"
+    },
+    {
+      "id": "tiny",
+      "name": "Boss: Tiny Tiger"
+    },
+    {
+      "id": "hanginout",
+      "name": "Hangin’ Out"
+    },
+    {
+      "id": "totallyfly",
+      "name": "Totally Fly"
+    },
+    {
+      "id": "digginit",
+      "name": "Diggin’ It"
+    },
+    {
+      "id": "roadgeheim",
+      "name": "Road to Ruin: Geheimzugang"
+    },
+    {
+      "id": "coldhard",
+      "name": "Cold Hard Crash"
+    },
+    {
+      "id": "ruination",
+      "name": "Ruination"
+    },
+    {
+      "id": "beehaving",
+      "name": "Bee-Having"
+    },
+    {
+      "id": "ngin",
+      "name": "Boss: N. Gin"
+    },
+    {
+      "id": "piston",
+      "name": "Piston It Away"
+    },
+    {
+      "id": "rockit",
+      "name": "Rock It"
+    },
+    {
+      "id": "nightfight",
+      "name": "Night Fight"
+    },
+    {
+      "id": "packattack",
+      "name": "Pack Attack"
+    },
+    {
+      "id": "spacedout",
+      "name": "Spaced Out"
+    },
+    {
+      "id": "cortex",
+      "name": "Boss: Neo Cortex"
+    },
+    {
+      "id": "hundert",
+      "name": "100 % und beide Enden"
+    }
+  ]
+}
