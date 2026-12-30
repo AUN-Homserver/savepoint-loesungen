@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ein leeres Kart springt mit Turboflammen von einer Schanze, dahinter eine große Sonne und eine Streckenschleife">
+<rect width="1200" height="680" fill="#5c180e"/>
+<circle cx="860" cy="290" r="330" fill="#7d2413"/>
+<circle cx="860" cy="290" r="272" fill="#b43c17"/>
+<circle cx="860" cy="290" r="212" fill="#f0801f"/>
+<circle cx="860" cy="290" r="158" fill="#ffc531"/>
+<path d="M620 530 680 512 712 436 742 426 836 426 858 452 878 512 965 512 992 452 1020 440 1110 440 1140 480 1200 492V680H620Z" fill="#451109"/>
+<path d="M0 545Q300 520 620 522T1200 520V680H0Z" fill="#330f0a"/>
+<ellipse cx="890" cy="588" rx="272" ry="56" fill="none" stroke="#f3e6da" stroke-width="58"/>
+<ellipse cx="890" cy="588" rx="272" ry="56" fill="none" stroke="#d8301c" stroke-width="58" stroke-dasharray="26 26"/>
+<ellipse cx="890" cy="588" rx="272" ry="56" fill="none" stroke="#6b5550" stroke-width="44"/>
+<ellipse cx="890" cy="588" rx="272" ry="56" fill="none" stroke="#ffe14a" stroke-width="3" stroke-dasharray="22 24"/>
+<path d="M606 612 738 474 772 474 772 612Z" fill="#1d0805"/>
+<path d="M590 612 722 474 752 474 752 612Z" fill="#8a4a25"/>
+<path d="M590 612 722 474 752 474 736 492 716 492 612 612Z" fill="#ffe14a"/>
+<path d="M634 612V584M668 612V550M702 612V516" stroke="#5a2b14" stroke-width="9"/>
+<g transform="translate(868 298) rotate(-17)">
+<path d="M-128 8C-190-18-236-6-292 34-250 30-236 38-262 62-214 46-190 52-206 78-168 54-146 44-124 40Z" fill="#e8421a"/>
+<path d="M-126 12C-172 0-204 8-240 34-208 32-196 38-208 52-172 42-150 40-124 36Z" fill="#ffb01f"/>
+<path d="M-124 16C-150 10-172 16-194 30-170 32-150 36-124 32Z" fill="#fff6c8"/>
+<path d="M-134 6h34v10h-34zM-134 26h34v10h-34z" fill="#c9c3c0"/>
+<ellipse cx="-62" cy="34" rx="50" ry="50" fill="#120504"/><ellipse cx="136" cy="44" rx="38" ry="38" fill="#120504"/>
+<path d="M-112-22h64v60h-64z" fill="#3a3333"/><path d="M-112-22h64v11h-64zM-112-1h64v9h-64z" fill="#8d8582"/>
+<path d="M-58-66q-14-8-20 6l-4 82h70l-14-16z" fill="#241210"/><path d="M-58-66q-14-8-20 6l-2 40 34 10z" fill="#4b2a25"/>
+<path d="M-100 26H-20L10 4Q86-18 150 14L204 40Q210 60 192 62H-92Q-110 48-100 26Z" fill="#0f9d92"/>
+<path d="M10 4Q86-18 150 14L204 40 120 32Q60 14-20 26Z" fill="#35d0bd"/>
+<path d="M66 34 132 40 184 50 192 62H54Z" fill="#0a6f69"/>
+<path d="M88-4 104 32 122 34 106-3Z" fill="#ffe14a"/>
+<path d="M46 2 22-34" stroke="#241210" stroke-width="7"/><path d="M8-22 34-50" stroke="#120504" stroke-width="10" stroke-linecap="round"/>
+<g><circle cx="-62" cy="46" r="52" fill="#1c0b09"/><circle cx="-62" cy="46" r="27" fill="#ffe14a"/><circle cx="-62" cy="46" r="10" fill="#1c0b09"/>
+<circle cx="142" cy="56" r="40" fill="#1c0b09"/><circle cx="142" cy="56" r="20" fill="#ffe14a"/><circle cx="142" cy="56" r="8" fill="#1c0b09"/></g>
+</g>
+</svg>
