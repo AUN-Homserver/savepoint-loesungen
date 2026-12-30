@@ -1,0 +1,147 @@
+{
+  "titel": "Crash",
+  "untertitel": "Mind over Mutant",
+  "plattform": "Playstation 2",
+  "farbe": "#c9c4ff",
+  "grund": "#3a0d20",
+  "schrift": "schriften/shrikhand-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "teile",
+      "name": "Find Coco’s Parts"
+    },
+    {
+      "id": "ngin",
+      "name": "Find N. Gin"
+    },
+    {
+      "id": "cocoboss",
+      "name": "Save Coco and Crunch"
+    },
+    {
+      "id": "eisweg",
+      "name": "Find Information on Nina"
+    },
+    {
+      "id": "frostkueste",
+      "name": "Travel to the Ice Prison"
+    },
+    {
+      "id": "gefaengnis",
+      "name": "Find Information on Nina’s School"
+    },
+    {
+      "id": "tkfrei",
+      "name": "Return to Ratcicle Kingdom"
+    },
+    {
+      "id": "heimweg",
+      "name": "Return to Wumpa Island"
+    },
+    {
+      "id": "kolosseum",
+      "name": "Reach the Desert"
+    },
+    {
+      "id": "dorfsuche",
+      "name": "Find RhinoRoller Village"
+    },
+    {
+      "id": "spikes",
+      "name": "Defeat Spikes"
+    },
+    {
+      "id": "schulweg",
+      "name": "Get to Nina’s School"
+    },
+    {
+      "id": "schule",
+      "name": "Protect Nina’s School Project"
+    },
+    {
+      "id": "hausangriff",
+      "name": "Defend Wumpa"
+    },
+    {
+      "id": "schrottweg",
+      "name": "Travel to the Junkyard"
+    },
+    {
+      "id": "schrottplatz",
+      "name": "Find Crunch and N. Brio"
+    },
+    {
+      "id": "crunch",
+      "name": "Save Crunch"
+    },
+    {
+      "id": "grimlyweg",
+      "name": "Travel to Mount Grimly"
+    },
+    {
+      "id": "berg",
+      "name": "Durch Mount Grimly"
+    },
+    {
+      "id": "yuktopus",
+      "name": "Save Uka Uka"
+    },
+    {
+      "id": "knochengrimly",
+      "name": "Knochen des Grimly Hero"
+    },
+    {
+      "id": "knochensnipe",
+      "name": "Knochen des Snipe Hero"
+    },
+    {
+      "id": "knochenmagmadon",
+      "name": "Knochen des Magmadon Hero"
+    },
+    {
+      "id": "ukarueck",
+      "name": "Return to Uka Uka"
+    },
+    {
+      "id": "doominator",
+      "name": "Return to the Doominator"
+    },
+    {
+      "id": "raumkopf",
+      "name": "Im Space Head"
+    },
+    {
+      "id": "cortex",
+      "name": "Defeat Cortex"
+    },
+    {
+      "id": "helden",
+      "name": "Ratcicle Hero und Sludge Hero"
+    },
+    {
+      "id": "bergrest",
+      "name": "Der See im Berg"
+    },
+    {
+      "id": "koop",
+      "name": "Sieben Missionen zu zweit"
+    },
+    {
+      "id": "arenen",
+      "name": "Fünf Arenen"
+    },
+    {
+      "id": "zaehler",
+      "name": "Kombos und Zähler"
+    },
+    {
+      "id": "mojofarm",
+      "name": "Mojo sammeln im Kolosseum"
+    },
+    {
+      "id": "hundert",
+      "name": "Die 100 Prozent prüfen"
+    }
+  ]
+}
