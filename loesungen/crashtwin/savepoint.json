@@ -1,0 +1,179 @@
+{
+  "titel": "Crash Twinsanity",
+  "untertitel": "",
+  "plattform": "Playstation 2",
+  "farbe": "#ffa1b8",
+  "grund": "#06263f",
+  "schrift": "schriften/luckiest-guy-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "strandeins",
+      "name": "N. Sanity Island: erster Strand"
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle Bungle"
+    },
+    {
+      "id": "neocortex",
+      "name": "Neo Cortex"
+    },
+    {
+      "id": "mechabandicoot",
+      "name": "Mecha-Bandicoot"
+    },
+    {
+      "id": "rollkampf",
+      "name": "Cavern Catastrophe: der Rollkampf"
+    },
+    {
+      "id": "bohrer",
+      "name": "Cavern Catastrophe: Ameisen und Bohrer"
+    },
+    {
+      "id": "strandzwei",
+      "name": "N. Sanity Island: zweiter Strand"
+    },
+    {
+      "id": "bienen",
+      "name": "Totem Hokum: Bienen und Bär"
+    },
+    {
+      "id": "dorf",
+      "name": "Totem Hokum: Fluss, Strand und Dorf"
+    },
+    {
+      "id": "dorfflucht",
+      "name": "Totem Hokum: Flucht vor dem Stamm"
+    },
+    {
+      "id": "farm",
+      "name": "N. Sanity Island: die Wurmfarm"
+    },
+    {
+      "id": "tikimon",
+      "name": "Tikimon"
+    },
+    {
+      "id": "stranddrei",
+      "name": "N. Sanity Island: dritter Strand"
+    },
+    {
+      "id": "eisaussen",
+      "name": "Iceberg Lab: rund ums Labor"
+    },
+    {
+      "id": "eisallein",
+      "name": "Ice Climb: Crash allein"
+    },
+    {
+      "id": "eismitcortex",
+      "name": "Ice Climb: mit Cortex"
+    },
+    {
+      "id": "ukauka",
+      "name": "Uka Uka"
+    },
+    {
+      "id": "laborinnen",
+      "name": "Iceberg Lab: im Labor"
+    },
+    {
+      "id": "slipslide",
+      "name": "Slip Slide Icecapades"
+    },
+    {
+      "id": "schiff",
+      "name": "High Seas Hi-Jinks: im Schiff"
+    },
+    {
+      "id": "ngin",
+      "name": "N. Gin"
+    },
+    {
+      "id": "walross",
+      "name": "High Seas Hi-Jinks: Flucht vor dem Walross"
+    },
+    {
+      "id": "tropybrio",
+      "name": "N. Tropy und N. Brio"
+    },
+    {
+      "id": "cococrash",
+      "name": "Iceberg Lab: auf zum Luftschiff"
+    },
+    {
+      "id": "schulhof",
+      "name": "Academy of Evil: der Schulhof"
+    },
+    {
+      "id": "boiler",
+      "name": "Boiler Room Doom"
+    },
+    {
+      "id": "dingodile",
+      "name": "Dingodile"
+    },
+    {
+      "id": "klassencrash",
+      "name": "Classroom Chaos: Crash und die Säure"
+    },
+    {
+      "id": "klassencortex",
+      "name": "Classroom Chaos: Cortex schießt sich frei"
+    },
+    {
+      "id": "daecher",
+      "name": "Rooftop Rampage: Nina über den Dächern"
+    },
+    {
+      "id": "busjagd",
+      "name": "Rooftop Rampage: Flucht vor dem Bus"
+    },
+    {
+      "id": "amberly",
+      "name": "Madame Amberly"
+    },
+    {
+      "id": "schulhofzurueck",
+      "name": "Academy of Evil: letzter Edelstein"
+    },
+    {
+      "id": "letzterhalt",
+      "name": "Iceberg Lab: letzter Halt"
+    },
+    {
+      "id": "rockslide",
+      "name": "Rockslide Rumble"
+    },
+    {
+      "id": "twinisland",
+      "name": "Twinsanity Island"
+    },
+    {
+      "id": "pursuit",
+      "name": "Bandicoot Pursuit: Cortex beschützen"
+    },
+    {
+      "id": "zwillingsstrand",
+      "name": "Bandicoot Pursuit: Strand vor der Festung"
+    },
+    {
+      "id": "antameins",
+      "name": "Ant Agony: Maschinen und Farbplatten"
+    },
+    {
+      "id": "antamzwei",
+      "name": "Ant Agony: Laser und letzte Tür"
+    },
+    {
+      "id": "zwillinge",
+      "name": "Die bösen Zwillinge"
+    },
+    {
+      "id": "nachspiel",
+      "name": "Nach dem Abspann"
+    }
+  ]
+}

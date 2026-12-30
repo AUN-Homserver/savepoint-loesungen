@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Eine runde Welt, durch einen Zickzack-Riss gespalten: links eine Tropeninsel mit Palme, rechts ein Eisberg mit Luftschiff">
+<defs>
+<clipPath id="heldlinks"><path d="M560 40H880L835 150L895 225L830 320L890 405L835 490L870 640H560Z"/></clipPath>
+<clipPath id="heldrechts"><path d="M1160 40H880L835 150L895 225L830 320L890 405L835 490L870 640H1160Z"/></clipPath>
+<clipPath id="heldrund"><circle cx="860" cy="330" r="240"/></clipPath>
+</defs>
+<rect width="1200" height="680" fill="#083250"/>
+<path d="M660 0H1130L1170 150L1120 330L1175 500L1140 680H700L760 560L640 430L770 300L650 170Z" fill="#0b3f61"/>
+<path d="M930 0L868 110L922 190L842 325L912 410L846 500L900 680H860L812 500L872 405L806 320L870 225L816 130L880 0Z" fill="#ffa1b8"/>
+<g transform="translate(-20 8) rotate(-4 860 330)"><g clip-path="url(#heldlinks)"><g clip-path="url(#heldrund)">
+<rect x="600" y="80" width="300" height="520" fill="#8fe3d2"/>
+<circle cx="762" cy="196" r="46" fill="#fff0b3"/>
+<path d="M600 330L668 250L706 292L760 214L905 372V420H600Z" fill="#3aa77c"/><path d="M760 214L738 246L756 258L774 246L792 254Z" fill="#ffa1b8"/>
+<path d="M600 372Q720 340 905 366V460H600Z" fill="#1f7f5f"/>
+<path d="M600 438Q740 392 905 418V480H600Z" fill="#ffdc94"/>
+<path d="M600 470Q700 446 780 470T905 462V600H600Z" fill="#12a0a6"/><path d="M600 516Q700 494 780 514T905 508V600H600Z" fill="#0b7f8c"/>
+<path d="M716 440Q702 350 738 278L752 282Q724 356 738 440Z" fill="#7a4a2b"/>
+<g fill="#0f6b4a"><path d="M746 282Q690 236 640 288Q696 270 746 282Z"/><path d="M746 282Q700 288 676 346Q712 306 746 282Z"/><path d="M746 282Q750 226 692 208Q722 244 746 282Z"/><path d="M746 282Q796 236 828 276Q786 268 746 282Z"/><path d="M746 282Q796 292 808 340Q778 304 746 282Z"/></g>
+<circle cx="740" cy="290" r="9" fill="#c9622d"/><circle cx="756" cy="292" r="9" fill="#e07a3a"/>
+</g></g></g>
+<g transform="translate(22 -8) rotate(4 860 330)"><g clip-path="url(#heldrechts)"><g clip-path="url(#heldrund)">
+<rect x="820" y="80" width="300" height="520" fill="#5a7fd8"/>
+<path d="M820 80H1110V210Q960 250 820 190Z" fill="#40609f"/>
+<path d="M820 470L850 390L886 402L930 288L968 330L1004 262L1050 380L1110 440V480H820Z" fill="#f2fbff"/>
+<path d="M930 288L942 372L916 420L960 470H1010L986 400L1004 262L968 330Z" fill="#b9dcf4"/><path d="M1050 380L1036 430L1062 470H1110V440Z" fill="#b9dcf4"/>
+<path d="M820 466H1110V600H820Z" fill="#17498f"/><path d="M850 466L880 530L930 556L990 540L1050 466Z" fill="#3f7fc4"/><path d="M820 520Q900 500 980 522T1110 514V600H820Z" fill="#0f3672" opacity=".75"/>
+<path d="M1062 172L1100 140V214L1062 192Z" fill="#ff7f9f"/>
+<ellipse cx="988" cy="180" rx="92" ry="37" fill="#ffa1b8"/><path d="M900 188Q988 226 1076 188Q1050 217 988 217Q926 217 900 188Z" fill="#d9668a"/><path d="M960 144Q944 180 960 216M1016 144Q1032 180 1016 216" fill="none" stroke="#d9668a" stroke-width="5"/>
+<path d="M958 224H1022L1010 246H968Z" fill="#123058"/><path d="M968 212V226M1012 212V226" stroke="#123058" stroke-width="4"/><circle cx="978" cy="234" r="4" fill="#fff0b3"/><circle cx="992" cy="234" r="4" fill="#fff0b3"/><circle cx="1006" cy="234" r="4" fill="#fff0b3"/>
+</g></g></g>
+<g fill="#ffa1b8"><path d="M826 40L846 58L828 74L814 56Z"/><path d="M906 606L924 622L908 642L892 624Z"/></g>
+</svg>
