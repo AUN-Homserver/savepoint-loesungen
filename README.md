@@ -13,6 +13,7 @@ Deutsche Komplettlösungen für das Spieleregal Savepoint. Jede hat ihr eigenes 
 | Crash Bandicoot: Der Zorn des Cortex | `crashwoc` |
 | Crash Nitro Kart | `crashnk` |
 | Crash Twinsanity | `crashtwin` |
+| Crash Tag Team Racing | `crashttr` |
 | Final Fantasy IV (Anthology) | `ff4` |
 | Final Fantasy V (Anthology) | `ff5` |
 | Final Fantasy IX | `ff9` |
