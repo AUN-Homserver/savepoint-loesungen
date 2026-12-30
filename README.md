@@ -14,6 +14,7 @@ Deutsche Komplettlösungen für das Spieleregal Savepoint. Jede hat ihr eigenes 
 | Crash Nitro Kart | `crashnk` |
 | Crash Twinsanity | `crashtwin` |
 | Crash Tag Team Racing | `crashttr` |
+| Crash of the Titans | `crashtitans` |
 | Final Fantasy IV (Anthology) | `ff4` |
 | Final Fantasy V (Anthology) | `ff5` |
 | Final Fantasy IX | `ff9` |
