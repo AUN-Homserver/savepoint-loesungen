@@ -2,6 +2,17 @@
  "format": 1,
  "loesungen": [
   {
+   "id": "bf3",
+   "titel": "Baphomets Fluch - Der schlafende Drache",
+   "untertitel": "",
+   "plattform": "Playstation 2",
+   "farbe": "#cfe58a",
+   "grund": "#0f2f29",
+   "stationen": 44,
+   "pruefsumme": "35e22aadbe017cd35c1c7ba14a10d9518a2f87e48432b84cbc5c06236bf55970",
+   "paket": "pakete/bf3-35e22aadbe017cd3.json"
+  },
+  {
    "id": "dragoon",
    "titel": "The Legend of Dragoon",
    "untertitel": "",
