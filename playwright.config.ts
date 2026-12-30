@@ -1,7 +1,7 @@
 import { defineConfig } from '@playwright/test';
 
-// Feste Version: Eine neue wird hier bewusst eingetragen
-const SAVEPOINT = 'ghcr.io/aun-homserver/savepoint:v0.2.0';
+// Feste Version, damit jede Prüfung wiederholbar ist. Neue Versionen trägt Renovate hier per Pull Request ein (renovate.json)
+const SAVEPOINT = 'ghcr.io/aun-homserver/savepoint:v0.3.0';
 const url = 'http://127.0.0.1:8470';
 
 export default defineConfig({
