@@ -1,0 +1,203 @@
+{
+  "titel": "Final Fantasy IX",
+  "untertitel": "",
+  "plattform": "Playstation",
+  "farbe": "#f7d774",
+  "grund": "#2f0d1b",
+  "schrift": "schriften/elsie-latin-900-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "primavista",
+      "name": "Theaterschiff Prima Vista"
+    },
+    {
+      "id": "alexandria",
+      "name": "Burgstadt Alexandria"
+    },
+    {
+      "id": "schloss",
+      "name": "Schloss Alexandria: die Entführung"
+    },
+    {
+      "id": "wald",
+      "name": "Verwunschener Wald"
+    },
+    {
+      "id": "eishoehle",
+      "name": "Höhle des ewigen Eises"
+    },
+    {
+      "id": "dali",
+      "name": "Dorf Dali"
+    },
+    {
+      "id": "frachtschiff",
+      "name": "Frachtschiff nach Lindblum"
+    },
+    {
+      "id": "lindblum",
+      "name": "Burgstadt Lindblum"
+    },
+    {
+      "id": "jagdfest",
+      "name": "Jagdfestival"
+    },
+    {
+      "id": "morast",
+      "name": "Morast der Qs und Chocobos Wald"
+    },
+    {
+      "id": "gizarmaluke",
+      "name": "Gizarmalukes Grotte"
+    },
+    {
+      "id": "burmecia",
+      "name": "Burgstadt Burmecia"
+    },
+    {
+      "id": "bergbahn",
+      "name": "Bergstation und Südentor"
+    },
+    {
+      "id": "treno",
+      "name": "Treno"
+    },
+    {
+      "id": "gargantula",
+      "name": "Gargantula-Tunnel"
+    },
+    {
+      "id": "cleyrastamm",
+      "name": "Cleyras Stamm"
+    },
+    {
+      "id": "cleyra",
+      "name": "Siedlung Cleyra"
+    },
+    {
+      "id": "befreiung",
+      "name": "Schloss Alexandria: Lili befreien"
+    },
+    {
+      "id": "zinnengebirge",
+      "name": "Zinnengebirge und Ramuh"
+    },
+    {
+      "id": "lindblumruinen",
+      "name": "Lindblum nach dem Angriff"
+    },
+    {
+      "id": "fossilienmine",
+      "name": "Fossilienmine"
+    },
+    {
+      "id": "kondeyapata",
+      "name": "Kondeya Pata"
+    },
+    {
+      "id": "schwarzmagier",
+      "name": "Dorf der Schwarzmagier"
+    },
+    {
+      "id": "bergweg",
+      "name": "Hochzeit und Bergweg"
+    },
+    {
+      "id": "madainsari",
+      "name": "Madain Sari"
+    },
+    {
+      "id": "iifar",
+      "name": "Baum Iifars"
+    },
+    {
+      "id": "rotschopf",
+      "name": "Rückkehr nach Madain Sari"
+    },
+    {
+      "id": "iifarkuja",
+      "name": "Baum Iifars: Kuja und Bahamut"
+    },
+    {
+      "id": "kroenung",
+      "name": "Alexandria vor der Krönung"
+    },
+    {
+      "id": "trenoturnier",
+      "name": "Kartenturnier in Treno"
+    },
+    {
+      "id": "angriff",
+      "name": "Angriff auf Alexandria"
+    },
+    {
+      "id": "lindblumkrone",
+      "name": "Lindblum: Tränke für Cid"
+    },
+    {
+      "id": "narzisse",
+      "name": "Mit der Blauen Narzisse übers Meer"
+    },
+    {
+      "id": "wuestenpalais",
+      "name": "Wüsten-Palais: zwei Gruppen"
+    },
+    {
+      "id": "oeilvert",
+      "name": "Oeil Vert"
+    },
+    {
+      "id": "palaisbefreiung",
+      "name": "Wüsten-Palais: Kerzen und Blutsteine"
+    },
+    {
+      "id": "estogaza",
+      "name": "Esto Gaza"
+    },
+    {
+      "id": "gurug",
+      "name": "Vulkan Gurug"
+    },
+    {
+      "id": "hildegard",
+      "name": "Hildegard III und die freie Welt"
+    },
+    {
+      "id": "ipsen",
+      "name": "Alte Hochburg Ipsen"
+    },
+    {
+      "id": "schreine",
+      "name": "Die vier Schreine"
+    },
+    {
+      "id": "terra",
+      "name": "Insel des Lichts und Terra"
+    },
+    {
+      "id": "branbarlu",
+      "name": "Bran Barlu"
+    },
+    {
+      "id": "pandaemonium",
+      "name": "Pandämonium"
+    },
+    {
+      "id": "letztevorbereitung",
+      "name": "Mit der Invincible um die Welt"
+    },
+    {
+      "id": "erinnerung",
+      "name": "Ort der Erinnerung, erster Teil"
+    },
+    {
+      "id": "erinnerung2",
+      "name": "Ort der Erinnerung, zweiter Teil"
+    },
+    {
+      "id": "kristallwelt",
+      "name": "Kristallwelt und das Finale"
+    }
+  ]
+}
