@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="576 40 548 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Eine Seilbahn schwebt über eine tiefe Schlucht, dahinter steht riesig ein roter Mond am hellen Himmel">
+<rect width="1200" height="680" fill="#a9d8f2"/>
+<path d="M0 0H1200V120Q980 176 720 128T260 140T0 104Z" fill="#8cc6ea"/>
+<path d="M0 0H1200V44Q900 92 600 52T0 40Z" fill="#6fb2de"/>
+<circle cx="850" cy="262" r="238" fill="#c4e6f7"/>
+<circle cx="850" cy="262" r="206" fill="#d9344f"/>
+<path d="M850 56A206 206 0 0 1 850 468A236 236 0 0 0 850 56Z" fill="#b01f41"/>
+<g fill="#b01f41"><ellipse cx="760" cy="196" rx="44" ry="38"/><ellipse cx="712" cy="292" rx="24" ry="22"/><ellipse cx="850" cy="126" rx="26" ry="18"/><ellipse cx="814" cy="388" rx="34" ry="24"/><circle cx="880" cy="214" r="15"/></g>
+<g fill="#ec5f73"><path d="M722 208A44 38 0 0 1 790 168A48 42 0 0 0 722 208ZM692 300A24 22 0 0 1 722 272A28 26 0 0 0 692 300ZM786 396A34 24 0 0 1 836 370A40 30 0 0 0 786 396Z"/></g>
+<g fill="#fff"><path d="M560 326Q584 294 624 306Q650 270 694 292Q730 288 742 318Q772 318 780 338H540Q542 326 560 326Z"/><path d="M930 178Q952 150 988 162Q1016 138 1046 162Q1082 160 1092 188H912Q914 178 930 178Z" opacity=".9"/></g>
+<path d="M0 420L90 372L176 404L268 350L372 398L470 372L560 430L640 408L720 452L800 430L890 456L980 404L1080 430L1200 366V680H0Z" fill="#5a8fc4"/>
+<path d="M0 476L120 436L250 462L340 430L452 468L520 540L590 680H0ZM1200 436L1110 462L1040 452L980 520L930 680H1200Z" fill="#345f9f"/>
+<path d="M590 680L620 580Q700 556 770 574T930 566L960 680Z" fill="#d5ecf8"/>
+<path d="M600 680L640 624Q740 600 830 622T950 618L960 680Z" fill="#fff"/>
+<path d="M0 548L150 520L306 536L420 508L548 524L566 572L540 600L590 646L574 680H0Z" fill="#182250"/>
+<path d="M420 508L548 524L566 572L540 600L590 646L574 680H520L500 610L470 580Z" fill="#26356f"/>
+<path d="M1200 500L1106 512L1030 498L1012 552L1038 590L1000 640L1012 680H1200Z" fill="#182250"/>
+<path d="M1030 498L1012 552L1038 590L1000 640L1012 680H1050L1070 604L1056 556L1074 505Z" fill="#26356f"/>
+<path d="M436 522L456 326H484L504 522H482L476 470H464L458 522ZM466 440H474L472 380H468Z" fill="#101839"/><path d="M430 316H510V334H430Z" fill="#101839"/>
+<path d="M1072 520L1090 290H1120L1140 520H1116L1110 460H1100L1094 520ZM1101 430H1109L1107 350H1103Z" fill="#101839"/><path d="M1062 280H1148V298H1062Z" fill="#101839"/>
+<path d="M0 412Q250 396 470 318Q700 372 846 366Q990 350 1105 282Q1150 262 1200 236" fill="none" stroke="#101839" stroke-width="7"/>
+<path d="M822 357H872L866 377H828Z" fill="#101839"/><circle cx="832" cy="364" r="9" fill="#f3f8ff"/><circle cx="862" cy="363" r="9" fill="#f3f8ff"/>
+<path d="M840 372H854V416H840Z" fill="#101839"/>
+<path d="M756 432Q760 408 790 408H904Q934 408 938 432L950 440V452H744V440Z" fill="#101839"/>
+<path d="M758 452H936V520Q936 556 900 556H794Q758 556 758 520Z" fill="#ffd9a0"/>
+<path d="M880 452H936V520Q936 556 900 556H866Q884 540 880 510Z" fill="#eeb873"/>
+<path d="M758 506H936V524H758Z" fill="#d9344f"/>
+<g fill="#22407c"><rect x="772" y="464" width="42" height="32" rx="7"/><rect x="826" y="464" width="42" height="32" rx="7"/><rect x="880" y="464" width="42" height="32" rx="7"/></g>
+<g fill="#8cc6ea"><path d="M778 490L798 468H808L786 492ZM832 490L852 468H862L840 492ZM886 490L906 468H916L894 492Z"/></g>
+<path d="M782 556H912L902 572H792Z" fill="#101839"/>
+<g fill="none" stroke="#182250" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M604 190q13-15 25 0q13-15 25 0M664 238q10-11 19 0q10-11 19 0M1020 92q12-13 22 0q12-13 22 0"/></g>
+</svg>

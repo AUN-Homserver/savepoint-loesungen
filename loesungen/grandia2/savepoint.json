@@ -1,0 +1,203 @@
+{
+  "titel": "Grandia 2",
+  "untertitel": "",
+  "plattform": "Playstation 2",
+  "farbe": "#a9d8f2",
+  "grund": "#101839",
+  "schrift": "schriften/federant-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "wittwald",
+      "name": "Witt Forest"
+    },
+    {
+      "id": "carbo",
+      "name": "Carbo Village"
+    },
+    {
+      "id": "garmia",
+      "name": "Black Forest und Garmia Tower"
+    },
+    {
+      "id": "carbo2",
+      "name": "Zurück in Carbo"
+    },
+    {
+      "id": "inor",
+      "name": "Inor Mountains"
+    },
+    {
+      "id": "agear",
+      "name": "Agear Town"
+    },
+    {
+      "id": "durham",
+      "name": "Durham Cave"
+    },
+    {
+      "id": "durhamtiefe",
+      "name": "Durham Cave, Tiefen"
+    },
+    {
+      "id": "ebenen",
+      "name": "Agear und die Baked Plains"
+    },
+    {
+      "id": "liligue",
+      "name": "Liligue City"
+    },
+    {
+      "id": "liliguehoehle",
+      "name": "Liligue Cave"
+    },
+    {
+      "id": "zunge",
+      "name": "Valmars Zunge"
+    },
+    {
+      "id": "lumir",
+      "name": "Lumir Forest"
+    },
+    {
+      "id": "mirumu",
+      "name": "Mirumu Village"
+    },
+    {
+      "id": "felsspalte",
+      "name": "Mysterious Fissure"
+    },
+    {
+      "id": "traumtor",
+      "name": "Aira und das Tor im Garten"
+    },
+    {
+      "id": "airasraum",
+      "name": "Aira’s Space"
+    },
+    {
+      "id": "heimberge",
+      "name": "St. Heim Mountains"
+    },
+    {
+      "id": "heim",
+      "name": "St. Heim Papal State"
+    },
+    {
+      "id": "pilgerweg",
+      "name": "Pilgrim Road"
+    },
+    {
+      "id": "raulhills",
+      "name": "Raul Hills"
+    },
+    {
+      "id": "cyrum",
+      "name": "Cyrum Kingdom"
+    },
+    {
+      "id": "basar",
+      "name": "Der Basar"
+    },
+    {
+      "id": "geheimgang",
+      "name": "Secret Passage"
+    },
+    {
+      "id": "anlage",
+      "name": "Schloss und Underground Plant"
+    },
+    {
+      "id": "klaue",
+      "name": "Valmars Klaue"
+    },
+    {
+      "id": "kroenung",
+      "name": "Abschied von Cyrum"
+    },
+    {
+      "id": "riff",
+      "name": "Ceceile Reef"
+    },
+    {
+      "id": "garlan",
+      "name": "Garlan Village"
+    },
+    {
+      "id": "grail",
+      "name": "Grail Mountain"
+    },
+    {
+      "id": "melfice",
+      "name": "Plateau of Memories"
+    },
+    {
+      "id": "ghosswest",
+      "name": "Ghoss Forest West"
+    },
+    {
+      "id": "nanan",
+      "name": "Nanan Village"
+    },
+    {
+      "id": "ghossost",
+      "name": "Ghoss Forest East"
+    },
+    {
+      "id": "greatrift",
+      "name": "The Great Rift"
+    },
+    {
+      "id": "demonslaw",
+      "name": "Demon’s Law"
+    },
+    {
+      "id": "valmarskoerper",
+      "name": "Valmar’s Body"
+    },
+    {
+      "id": "herz",
+      "name": "St. Heim unter Angriff"
+    },
+    {
+      "id": "mond",
+      "name": "Valmar’s Moon"
+    },
+    {
+      "id": "cyrumrueckkehr",
+      "name": "Rückkehr nach Cyrum"
+    },
+    {
+      "id": "raulspezial",
+      "name": "Raul Hills, Sonderstufe"
+    },
+    {
+      "id": "geburtsort",
+      "name": "Birthplace of the Gods"
+    },
+    {
+      "id": "pruefung",
+      "name": "Die Prüfung"
+    },
+    {
+      "id": "neuvalmar",
+      "name": "New Valmar 1 und 2"
+    },
+    {
+      "id": "neuvalmar3",
+      "name": "New Valmar 3"
+    },
+    {
+      "id": "kern",
+      "name": "Valmar’s Core"
+    },
+    {
+      "id": "chaos",
+      "name": "Room of Chaos"
+    },
+    {
+      "id": "epilog",
+      "name": "Ein Jahr später"
+    }
+  ]
+}
