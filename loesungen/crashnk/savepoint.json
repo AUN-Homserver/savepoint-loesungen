@@ -1,0 +1,175 @@
+{
+  "titel": "Crash Nitro Kart",
+  "untertitel": "",
+  "plattform": "Playstation 2",
+  "farbe": "#b8f27c",
+  "grund": "#052b22",
+  "schrift": "schriften/russo-one-latin-400-normal.woff2",
+  "titelmass": 1.12,
+  "stationen": [
+    {
+      "id": "inferno",
+      "name": "Inferno Island"
+    },
+    {
+      "id": "jungle",
+      "name": "Jungle Boogie"
+    },
+    {
+      "id": "tempel",
+      "name": "Tiny Temple"
+    },
+    {
+      "id": "krunk",
+      "name": "Boss: Krunk"
+    },
+    {
+      "id": "meteor",
+      "name": "Meteor Gorge"
+    },
+    {
+      "id": "ruinen",
+      "name": "Barin Ruins"
+    },
+    {
+      "id": "tiefsee",
+      "name": "Deep Sea Driving"
+    },
+    {
+      "id": "nash",
+      "name": "Boss: Nash"
+    },
+    {
+      "id": "zeit",
+      "name": "Out of Time"
+    },
+    {
+      "id": "uhrwerk",
+      "name": "Clockwork Wumpa"
+    },
+    {
+      "id": "donner",
+      "name": "Thunder Struck"
+    },
+    {
+      "id": "norm",
+      "name": "Boss: Norm"
+    },
+    {
+      "id": "fabrik",
+      "name": "Assembly Lane"
+    },
+    {
+      "id": "android",
+      "name": "Android Alley"
+    },
+    {
+      "id": "elektron",
+      "name": "Electron Avenue"
+    },
+    {
+      "id": "geary",
+      "name": "Boss: Geary"
+    },
+    {
+      "id": "velo",
+      "name": "Velo, erstes Rennen"
+    },
+    {
+      "id": "infernomarke",
+      "name": "Inferno Island: Marke und Relikt"
+    },
+    {
+      "id": "junglemarke",
+      "name": "Jungle Boogie: Marke und Relikt"
+    },
+    {
+      "id": "tempelmarke",
+      "name": "Tiny Temple: Marke und Relikt"
+    },
+    {
+      "id": "meteormarke",
+      "name": "Meteor Gorge: Marke und Relikt"
+    },
+    {
+      "id": "ruinenmarke",
+      "name": "Barin Ruins: Marke und Relikt"
+    },
+    {
+      "id": "tiefseemarke",
+      "name": "Deep Sea Driving: Marke und Relikt"
+    },
+    {
+      "id": "zeitmarke",
+      "name": "Out of Time: Marke und Relikt"
+    },
+    {
+      "id": "uhrwerkmarke",
+      "name": "Clockwork Wumpa: Marke und Relikt"
+    },
+    {
+      "id": "donnermarke",
+      "name": "Thunder Struck: Marke und Relikt"
+    },
+    {
+      "id": "fabrikmarke",
+      "name": "Assembly Lane: Marke und Relikt"
+    },
+    {
+      "id": "androidmarke",
+      "name": "Android Alley: Marke und Relikt"
+    },
+    {
+      "id": "elektronmarke",
+      "name": "Electron Avenue: Marke und Relikt"
+    },
+    {
+      "id": "turmoil",
+      "name": "Arena: Temple Turmoil"
+    },
+    {
+      "id": "frenzy",
+      "name": "Arena: Frozen Frenzy"
+    },
+    {
+      "id": "desert",
+      "name": "Arena: Desert Storm"
+    },
+    {
+      "id": "mayhem",
+      "name": "Arena: Magnetic Mayhem"
+    },
+    {
+      "id": "cuprot",
+      "name": "Roter Edelstein-Cup"
+    },
+    {
+      "id": "cupgruen",
+      "name": "Grüner Edelstein-Cup"
+    },
+    {
+      "id": "cupblau",
+      "name": "Blauer Edelstein-Cup"
+    },
+    {
+      "id": "cuplila",
+      "name": "Lila Edelstein-Cup"
+    },
+    {
+      "id": "hyperrelikt",
+      "name": "Hyper Spaceway: das 13. Relikt"
+    },
+    {
+      "id": "velozwei",
+      "name": "Velo, zweites Rennen"
+    },
+    {
+      "id": "zweitesteam",
+      "name": "Zweites Team: noch einmal zu 100 %"
+    },
+    {
+      "id": "geister",
+      "name": "Zeitfahren: die Geister von N. Tropy"
+    }
+  ]
+}
