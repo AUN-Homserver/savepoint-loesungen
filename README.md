@@ -8,6 +8,7 @@ Deutsche Komplettlösungen für das Spieleregal Savepoint. Jede hat ihr eigenes 
 | Final Fantasy IV (Anthology) | `ff4` |
 | Final Fantasy V (Anthology) | `ff5` |
 | Final Fantasy IX | `ff9` |
+| Kingdom Hearts | `kh1` |
 | Legend of Legaia | `legaia` |
 | The Legend of Dragoon | `dragoon` |
 | MediEvil | `medievil` |
