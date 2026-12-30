@@ -68,6 +68,28 @@
    "paket": "pakete/crashnk-ac438f1d753bef78.json"
   },
   {
+   "id": "crashtitans",
+   "titel": "Crash of the Titans",
+   "untertitel": "",
+   "plattform": "Playstation 2",
+   "farbe": "#ffcf5c",
+   "grund": "#22260f",
+   "stationen": 20,
+   "pruefsumme": "a33f112e53f66b0edc4868ac85bd900ae78aa93ae382ffd8a0817e088cecb565",
+   "paket": "pakete/crashtitans-a33f112e53f66b0e.json"
+  },
+  {
+   "id": "crashttr",
+   "titel": "Crash Tag Team Racing",
+   "untertitel": "",
+   "plattform": "Playstation 2",
+   "farbe": "#ff9ecb",
+   "grund": "#1c1138",
+   "stationen": 61,
+   "pruefsumme": "ab59a0b307d2f0add730c7b5532de24b4fd6256c254dcd17c49151b76debf772",
+   "paket": "pakete/crashttr-ab59a0b307d2f0ad.json"
+  },
+  {
    "id": "crashtwin",
    "titel": "Crash Twinsanity",
    "untertitel": "",
