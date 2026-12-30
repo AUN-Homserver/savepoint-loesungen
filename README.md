@@ -9,6 +9,7 @@ Deutsche Komplettlösungen für das Spieleregal Savepoint. Jede hat ihr eigenes 
 | Legend of Legaia | `legaia` |
 | The Legend of Dragoon | `dragoon` |
 | MediEvil | `medievil` |
+| The Legend of Spyro: A New Beginning | `spyro-anb` |
 
 ## Ins eigene Regal holen
 
