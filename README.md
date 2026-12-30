@@ -13,11 +13,11 @@ Deutsche Komplettlösungen für das Spieleregal Savepoint. Jede hat ihr eigenes 
 
 ## Ins eigene Regal holen
 
-Savepoint zeigt im Regal unter „Sammlung“ (ab Version 0.3.0), welche Lösungen neu sind oder sich geändert haben. Übernommen wird nur, was
-du anklickst. Dein Fortschritt bleibt auf deinem Server und kommt nie hierher.
+Savepoint zeigt im Regal unter „Sammlung“, welche Lösungen neu sind oder sich geändert haben. Übernommen wird nur, was du anklickst.
+Dein Fortschritt bleibt auf deinem Server und kommt nie hierher.
 
-Mit Version 0.2.0 geht es von Hand: Repo herunterladen und im Regal unter „Lösungen verwalten“ den Ordner
-`loesungen/<id>` auswählen.
+Fehlt „Sammlung“ im Regal, ist dein Savepoint älter: am besten aktualisieren. Von Hand geht es auch, dafür das Repo herunterladen und
+unter „Lösungen verwalten“ den Ordner `loesungen/<id>` auswählen.
 
 ## Eine Lösung beitragen
 
@@ -47,6 +47,9 @@ die die Lösung nutzen.
 
 Nach jedem Merge baut GitHub den Branch `katalog`: `katalog.json` mit Titel und Prüfsumme jeder Lösung und je ein Paket unter `pakete/`.
 Savepoint liest nur diesen Branch und lehnt Pakete ab, deren Prüfsumme nicht stimmt.
+
+Geprüft wird gegen eine feste Version von Savepoint (`playwright.config.ts`). Erscheint eine neue, öffnet Renovate einen Pull Request, und
+alle Lösungen laufen dort gegen sie. Ist die Prüfung grün, wird er übernommen, sonst bleibt er offen und die alte Version gilt weiter.
 
 ## Rechtliches
 
