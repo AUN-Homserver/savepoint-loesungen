@@ -1,0 +1,91 @@
+{
+  "titel": "Crash of the Titans",
+  "untertitel": "",
+  "plattform": "Playstation 2",
+  "farbe": "#ffcf5c",
+  "grund": "#22260f",
+  "schrift": "schriften/knewave-latin-400-normal.woff2",
+  "titelmass": 1.2,
+  "stationen": [
+    {
+      "id": "anewhop",
+      "name": "A New Hop"
+    },
+    {
+      "id": "agestory",
+      "name": "A Succumbing to Age Story"
+    },
+    {
+      "id": "zerojourney",
+      "name": "A Zero’s Journey"
+    },
+    {
+      "id": "templezoom",
+      "name": "The Temple of Zoom"
+    },
+    {
+      "id": "emeraldpity",
+      "name": "The Emerald Pity"
+    },
+    {
+      "id": "yellowbrick",
+      "name": "Don’t Eat the Yellow Brick Load"
+    },
+    {
+      "id": "blizzard",
+      "name": "The Blizzard of Claws"
+    },
+    {
+      "id": "lifesbeach",
+      "name": "Life’s a Beach"
+    },
+    {
+      "id": "overboard",
+      "name": "Operation Overboard"
+    },
+    {
+      "id": "sludgetoofar",
+      "name": "A Sludge Too Far"
+    },
+    {
+      "id": "shockawesome",
+      "name": "Shock and Awesome"
+    },
+    {
+      "id": "massconstruct",
+      "name": "Weapons of Mass Construction"
+    },
+    {
+      "id": "doomraker",
+      "name": "Doomraker"
+    },
+    {
+      "id": "familytree",
+      "name": "Family Tree"
+    },
+    {
+      "id": "calamityville",
+      "name": "Calamityville Horror"
+    },
+    {
+      "id": "timbertrials",
+      "name": "Timber Trials"
+    },
+    {
+      "id": "adoltedu",
+      "name": "Adolt Edumacation"
+    },
+    {
+      "id": "warwhirls",
+      "name": "War of the Whirls"
+    },
+    {
+      "id": "minority",
+      "name": "Minority Rapport"
+    },
+    {
+      "id": "revengeance",
+      "name": "Revengeance 2: The Revengicide"
+    }
+  ]
+}
