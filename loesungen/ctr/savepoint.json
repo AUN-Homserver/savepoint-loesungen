@@ -1,0 +1,163 @@
+{
+  "titel": "Crash Team Racing",
+  "untertitel": "",
+  "plattform": "Playstation",
+  "farbe": "#ffe14a",
+  "grund": "#330f0a",
+  "schrift": "schriften/racing-sans-one-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "start",
+      "name": "Fahrer wählen und üben"
+    },
+    {
+      "id": "crashcove",
+      "name": "Crash Cove"
+    },
+    {
+      "id": "roostubes",
+      "name": "Roo’s Tubes"
+    },
+    {
+      "id": "ripperroo",
+      "name": "Ripper Roo"
+    },
+    {
+      "id": "mysterycaves",
+      "name": "Mystery Caves"
+    },
+    {
+      "id": "sewerspeedway",
+      "name": "Sewer Speedway"
+    },
+    {
+      "id": "skullrock",
+      "name": "Skull Rock"
+    },
+    {
+      "id": "cocopark",
+      "name": "Coco Park"
+    },
+    {
+      "id": "tigertemple",
+      "name": "Tiger Temple"
+    },
+    {
+      "id": "papuspyramid",
+      "name": "Papu’s Pyramid"
+    },
+    {
+      "id": "dingocanyon",
+      "name": "Dingo Canyon"
+    },
+    {
+      "id": "papupapu",
+      "name": "Papu Papu"
+    },
+    {
+      "id": "rampageruins",
+      "name": "Rampage Ruins"
+    },
+    {
+      "id": "blizzardbluff",
+      "name": "Blizzard Bluff"
+    },
+    {
+      "id": "dragonmines",
+      "name": "Dragon Mines"
+    },
+    {
+      "id": "polarpass",
+      "name": "Polar Pass"
+    },
+    {
+      "id": "tinyarena",
+      "name": "Tiny Arena"
+    },
+    {
+      "id": "komodojoe",
+      "name": "Komodo Joe"
+    },
+    {
+      "id": "rockyroad",
+      "name": "Rocky Road"
+    },
+    {
+      "id": "nginlabs",
+      "name": "N. Gin Labs"
+    },
+    {
+      "id": "cortexcastle",
+      "name": "Cortex Castle"
+    },
+    {
+      "id": "hotairskyway",
+      "name": "Hot Air Skyway"
+    },
+    {
+      "id": "oxidestation",
+      "name": "Oxide Station"
+    },
+    {
+      "id": "pinstripe",
+      "name": "Pinstripe"
+    },
+    {
+      "id": "nitrocourt",
+      "name": "Nitro Court"
+    },
+    {
+      "id": "oxide1",
+      "name": "Nitros Oxide, erstes Rennen"
+    },
+    {
+      "id": "zweiterunde",
+      "name": "Zweite Runde: Marken und Relikte"
+    },
+    {
+      "id": "rotercup",
+      "name": "Roter Edelstein-Cup"
+    },
+    {
+      "id": "gruenercup",
+      "name": "Grüner Edelstein-Cup"
+    },
+    {
+      "id": "blauercup",
+      "name": "Blauer Edelstein-Cup"
+    },
+    {
+      "id": "gelbercup",
+      "name": "Gelber Edelstein-Cup"
+    },
+    {
+      "id": "lilacup",
+      "name": "Lila Edelstein-Cup"
+    },
+    {
+      "id": "slidecoliseum",
+      "name": "Slide Coliseum"
+    },
+    {
+      "id": "turbotrack",
+      "name": "Turbo Track"
+    },
+    {
+      "id": "oxide2",
+      "name": "Nitros Oxide, letztes Rennen"
+    },
+    {
+      "id": "arcadecups",
+      "name": "Arcade-Pokale und Kampfarenen"
+    },
+    {
+      "id": "ntropy",
+      "name": "Zeitfahren gegen N. Tropy"
+    },
+    {
+      "id": "oxidegeist",
+      "name": "Geister von Nitros Oxide"
+    }
+  ]
+}

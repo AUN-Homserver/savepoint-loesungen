@@ -8,6 +8,7 @@ Deutsche Komplettlösungen für das Spieleregal Savepoint. Jede hat ihr eigenes 
 | Crash Bandicoot | `crash1` |
 | Crash Bandicoot 2: Cortex Strikes Back | `crash2` |
 | Crash Bandicoot 3: Warped | `crash3` |
+| Crash Team Racing | `ctr` |
 | Final Fantasy IV (Anthology) | `ff4` |
 | Final Fantasy V (Anthology) | `ff5` |
 | Final Fantasy IX | `ff9` |
