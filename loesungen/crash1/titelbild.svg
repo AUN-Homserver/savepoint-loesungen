@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Eine riesige Steinkugel rollt einen Dschungelpfad herunter und zerbricht einen Holzzaun">
+<rect width="1200" height="680" fill="#2b1a06"/>
+<path d="M500 0H1200V680H560Q440 330 500 0Z" fill="#4a2a0a"/>
+<circle cx="835" cy="270" r="345" fill="#7c3f10"/><circle cx="835" cy="250" r="285" fill="#b9601a"/><circle cx="835" cy="235" r="235" fill="#ee9440"/><circle cx="835" cy="215" r="170" fill="#ffc578"/>
+<path d="M560 0h44l-12 420h-50zM1090 0h52l22 460h-60z" fill="#5a3410"/><path d="M640 0h24l-8 360h-24zM1022 0h26l14 370h-30z" fill="#8a4a14"/>
+<path d="M430 0Q520 120 640 60Q590 10 610 0ZM1200 0V150Q1090 160 1010 40Q1060 30 1050 0Z" fill="#1f4a1e"/>
+<path d="M480 0Q610 40 700 0ZM960 0Q1050 60 1140 0Z" fill="#2f6a2a"/>
+<path d="M520 400Q600 330 700 372L760 400H920Q1010 320 1200 360V560H480Z" fill="#24551f"/>
+<path d="M560 420Q640 370 730 410L640 520H500ZM930 410Q1040 350 1200 420V540H1040Z" fill="#397a2e"/>
+<path d="M742 392H928L1190 680H440Z" fill="#c98645"/><path d="M742 392L440 680H372L716 392ZM928 392L1190 680H1262L954 392Z" fill="#7c4617"/>
+<path d="M700 470L980 470L1002 494L672 494Z" fill="#b57437"/><path d="M606 562H1060L1090 594H566Z" fill="#b57437"/>
+<ellipse cx="838" cy="512" rx="182" ry="30" fill="#6b3a12"/>
+<g id="kugel"><circle cx="835" cy="325" r="186" fill="#77695a"/>
+<path d="M664 252A186 186 0 0 1 806 141L842 216L762 288Z" fill="#b8a994"/><path d="M806 141A186 186 0 0 1 978 206L926 258L842 216Z" fill="#cdbfa9"/>
+<path d="M842 216L926 258L916 356L806 372L762 288Z" fill="#998a77"/><path d="M664 252L762 288L806 372L716 432A186 186 0 0 1 664 252Z" fill="#8a7b69"/>
+<path d="M978 206A186 186 0 0 1 1018 354L916 356L926 258Z" fill="#7f7161"/><path d="M806 372L916 356L960 463A186 186 0 0 1 716 432Z" fill="#66594c"/><path d="M916 356L1018 354A186 186 0 0 1 960 463Z" fill="#51463b"/>
+<path d="M842 216l-14 34 20 26-8 30M806 372l24 22-6 34M716 330l26 10 6 26" fill="none" stroke="#4a3f35" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<path d="M664 500q-46-8-66 22q34 18 74 2zM1004 498q48-10 70 20q-36 20-78 4z" fill="#ecc592"/>
+<g><path d="M690 520l22-74 20 6-18 76z" fill="#e0a45c"/><path d="M958 522l-10-70 20-4 14 72z" fill="#e0a45c"/><path d="M596 452l78 30-6 18-80-30z" fill="#a5642a"/><path d="M1008 470l84-40 8 18-82 40z" fill="#a5642a"/><path d="M742 540l70 14-4 20-70-12zM880 556l72-16 4 18-72 18z" fill="#8d4f1c"/></g>
+<path d="M700 612H980L1010 650H664Z" fill="#2b1a06"/><path d="M700 612H980L986 620H694Z" fill="#8a5320"/>
+<path d="M440 680Q470 560 590 590Q540 610 560 640Q620 620 650 680ZM1200 680V520Q1100 520 1084 610Q1120 600 1130 630Q1080 640 1070 680Z" fill="#16370f"/>
+<path d="M0 680V600Q120 560 230 610T470 640L480 680Z" fill="#1f1204"/>
+</svg>

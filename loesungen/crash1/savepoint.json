@@ -1,0 +1,147 @@
+{
+  "titel": "Crash Bandicoot",
+  "untertitel": "",
+  "plattform": "Playstation",
+  "farbe": "#ffb27a",
+  "grund": "#2b1a06",
+  "schrift": "schriften/titan-one-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "sanitybeach",
+      "name": "N. Sanity Beach"
+    },
+    {
+      "id": "junglerollers",
+      "name": "Jungle Rollers"
+    },
+    {
+      "id": "greatgate",
+      "name": "The Great Gate"
+    },
+    {
+      "id": "boulders",
+      "name": "Boulders"
+    },
+    {
+      "id": "upstream",
+      "name": "Upstream"
+    },
+    {
+      "id": "papupapu",
+      "name": "Papu Papu"
+    },
+    {
+      "id": "rollingstones",
+      "name": "Rolling Stones"
+    },
+    {
+      "id": "hogwild",
+      "name": "Hog Wild"
+    },
+    {
+      "id": "nativefortress",
+      "name": "Native Fortress"
+    },
+    {
+      "id": "upthecreek",
+      "name": "Up the Creek"
+    },
+    {
+      "id": "ripperroo",
+      "name": "Ripper Roo"
+    },
+    {
+      "id": "lostcity",
+      "name": "The Lost City"
+    },
+    {
+      "id": "templeruins",
+      "name": "Temple Ruins"
+    },
+    {
+      "id": "roadtonowhere",
+      "name": "Road to Nowhere"
+    },
+    {
+      "id": "boulderdash",
+      "name": "Boulder Dash"
+    },
+    {
+      "id": "sunsetvista",
+      "name": "Sunset Vista"
+    },
+    {
+      "id": "wholehog",
+      "name": "Whole Hog"
+    },
+    {
+      "id": "koalakong",
+      "name": "Koala Kong"
+    },
+    {
+      "id": "heavymachinery",
+      "name": "Heavy Machinery"
+    },
+    {
+      "id": "cortexpower",
+      "name": "Cortex Power"
+    },
+    {
+      "id": "generatorroom",
+      "name": "Generator Room"
+    },
+    {
+      "id": "toxicwaste",
+      "name": "Toxic Waste"
+    },
+    {
+      "id": "pinstripe",
+      "name": "Pinstripe"
+    },
+    {
+      "id": "highroad",
+      "name": "The High Road"
+    },
+    {
+      "id": "slipperyclimb",
+      "name": "Slippery Climb"
+    },
+    {
+      "id": "lightsout",
+      "name": "Lights Out"
+    },
+    {
+      "id": "jawsofdarkness",
+      "name": "Jaws of Darkness"
+    },
+    {
+      "id": "fumbling",
+      "name": "Fumbling in the Dark"
+    },
+    {
+      "id": "castlemachinery",
+      "name": "Castle Machinery"
+    },
+    {
+      "id": "nitrusbrio",
+      "name": "Nitrus Brio"
+    },
+    {
+      "id": "thelab",
+      "name": "The Lab"
+    },
+    {
+      "id": "ruecktour",
+      "name": "Rücktour für 100 %"
+    },
+    {
+      "id": "greathall",
+      "name": "The Great Hall"
+    },
+    {
+      "id": "neocortex",
+      "name": "Dr. Neo Cortex"
+    }
+  ]
+}
