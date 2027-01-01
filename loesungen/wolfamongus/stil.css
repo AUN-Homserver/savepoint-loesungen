@@ -1,0 +1,69 @@
+:root{color-scheme:light dark;--bg:light-dark(#f4e6ea,#1d0b16);--fl:light-dark(#fff8f8,#2c1221);--ink:light-dark(#2a0d1d,#f7e5e4);--leise:light-dark(#6b4455,#cfa9b2);--rot:light-dark(#a81f41,#ffab91);--gruen:light-dark(#0d6461,#7fd0cc);--lin:light-dark(#d5b5c0,#5f2c44);--warn:light-dark(#ffd0bf,#5a1a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:68px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 'Alegreya Sans','Segoe UI',sans-serif;overflow-x:clip;padding-bottom:110px}
+h1,h2{font-family:Limelight,'Bodoni MT',Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,5vw,46px)}h3{font-size:23px;line-height:1.2;margin:0 0 8px}h4{font-size:18px;margin:22px 0 8px}
+p,ul,ol,dl,figure{margin:0 0 14px}a{color:var(--rot);text-underline-offset:3px}small{display:block;font-size:15px;color:var(--leise);line-height:1.35}
+em{font-style:normal;font-weight:700;font-size:14px;color:var(--rot)}
+.klein{font-size:15px;color:var(--leise)}[hidden]{display:none!important}
+button,input{font:inherit;color:inherit}button{cursor:pointer;min-height:46px}
+:focus-visible{outline:3px solid var(--gruen);outline-offset:3px}
+.sprung{position:absolute;left:-999px;z-index:9;background:#ffab91;color:#1d0b16;padding:12px}.sprung:focus{left:8px;top:8px}
+.kopf{position:relative;background:#1d0b16;color:#fff1ea}
+#held{display:block;width:100%;height:min(74vh,680px)}
+.titel{position:absolute;left:max(5vw,20px);bottom:36px;width:min(430px,40vw)}
+h1{font-size:clamp(40px,5.4vw,76px);line-height:1;margin-bottom:14px;text-shadow:0 3px 0 #1d0b16}
+.titel p{text-shadow:0 1px 6px #1d0b16}
+.los{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+#weiter,#start{background:#ffab91;color:#1d0b16;border:0;border-radius:4px;padding:10px 22px;font-weight:800;font-size:18px}
+#weiter:hover,#start:hover{background:#ffc9b6}
+nav{position:sticky;top:0;z-index:5;background:#1d0b16;color:#f7e5e4}
+nav div{display:flex;gap:4px;overflow-x:auto;padding:0 max(5vw,10px);scrollbar-width:none}
+nav a{flex:none;color:inherit;text-decoration:none;padding:13px 11px;font-weight:700}nav a:hover{color:#ffab91}nav a:focus-visible{outline-offset:-4px}
+section,.fall{padding:clamp(36px,6vw,72px) max(5vw,16px);max-width:1240px;margin:auto}
+section>h2{margin-bottom:16px}section>p{max-width:68ch}
+.gross{font-size:21px;line-height:1.4}.zwei{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 48px;margin-top:22px}
+ul,ol{padding-left:22px}li{margin-bottom:7px}
+.fehler{list-style:none;padding:0}.fehler li{padding:10px 0;border-bottom:1px solid var(--lin)}
+.tasten div,.kampf div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--lin)}dt{font-weight:800}dd{margin:0}
+.tasten dt{background:var(--ink);color:var(--bg);border-radius:4px;text-align:center;align-self:start;padding:3px}
+.hinweis{background:var(--fl);padding:14px 18px;border-radius:4px}
+#suchb{background:var(--fl);padding:18px;border-radius:4px;margin-bottom:34px}#suchb label{font-weight:800;display:block;margin-bottom:6px}#suchb p{margin:8px 0 0}#treffer:empty{display:none}
+#q{width:100%;min-height:48px;padding:8px 14px;border:2px solid var(--leise);border-radius:4px;background:var(--bg)}
+.episode{background:#57162f;color:#fff1ea;padding:30px clamp(18px,4vw,40px);margin:54px 0 20px;border-radius:4px;background-image:radial-gradient(circle at 92% 50%,#ffab91 0 88px,transparent 89px)}
+.episode p{margin:0;max-width:calc(100% - 130px)}.episode p:first-child{font-weight:800}.episode h2{margin:4px 0 8px;max-width:calc(100% - 130px)}
+.ort{background:var(--fl);padding:24px clamp(16px,3vw,34px);margin-bottom:16px;border-radius:4px}
+.ort h3{font-size:25px}.fertig{background:none;box-shadow:inset 0 0 0 1px var(--lin)}.fertig h3{color:var(--gruen)}
+.warn{background:var(--warn);padding:12px 15px;border-radius:4px}.warn b:first-child{display:block}
+.inhalt{display:flex;gap:36px}.inhalt>div{flex:1}.inhalt ol{max-width:62ch}.inhalt figure{flex:0 0 370px}
+.tipp{color:var(--leise);max-width:64ch}
+figure svg{display:block;width:100%;max-width:400px;height:auto}
+.rueckblick{list-style:none;margin:16px 0;padding:12px 15px 6px;border:2px dashed var(--gruen);border-radius:4px}
+.frage{border:0;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:10px}.frage legend{font-weight:800;font-size:18px;padding:0 0 8px}
+.frage button{text-align:left;background:var(--bg);border:2px solid var(--lin);border-radius:4px;padding:10px 13px}.frage em{float:right}.frage button:hover{border-color:var(--rot)}
+.frage [aria-pressed=true]{background:var(--rot);color:var(--bg);border-color:var(--rot)}.frage [aria-pressed=true] :is(small,em){color:inherit}
+.faecher{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:4px 26px}
+.ck{display:flex;gap:12px;align-items:flex-start;padding:10px 0;cursor:pointer;min-height:44px}.ck span{flex:1}
+.ck input{appearance:none;flex:none;width:26px;height:26px;margin:0;border:2px solid var(--leise);border-radius:4px;background:var(--bg);cursor:pointer}
+.ck input:checked{border-color:var(--gruen);background:var(--gruen);box-shadow:inset 0 0 0 5px var(--bg)}
+.erledigt{margin-top:16px;border-top:1px solid var(--lin)}.erledigt .ck{font-weight:800;font-size:19px;padding-bottom:0;align-items:center}
+.fach{display:flex;gap:10px;border-bottom:1px solid var(--lin)}.fach .ck{flex:1}.fach>a{padding:11px 6px}
+.nurv .fach:not(.v){display:none}
+details{margin-bottom:10px;background:var(--fl);border-radius:4px;padding:0 18px}summary{display:flex;justify-content:space-between;gap:12px;padding:15px 0;cursor:pointer;font-size:19px}details .faecher{padding-bottom:16px}
+#folgen,#qliste{list-style:none;padding:0}#folgen li,#qliste li{padding:10px 0;border-bottom:1px solid var(--lin);margin:0}
+#wahlliste{list-style:none;padding:0}#wahlliste li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-bottom:1px solid var(--lin);margin:0}#wahlliste span{color:var(--leise);text-align:right}#wahlliste .da span{color:var(--gruen);font-weight:800}
+.werk{max-width:680px;display:grid;gap:14px}.wahl{display:flex;flex-wrap:wrap;gap:8px}.wahl button{flex:1;background:var(--fl);border:2px solid var(--lin);border-radius:4px;font-weight:700}.wahl [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+#ring{position:relative;height:280px;background:#57162f;color:#fff1ea;border-radius:4px;overflow:hidden;text-align:center;padding-top:14px}#ansage{font-size:22px;font-weight:800;margin:0}
+#feld{position:absolute;inset:56px 0 14px}.taste{position:absolute;inset:0;margin:auto;width:104px;height:104px;border-radius:8px;background:#ffab91;color:#1d0b16;font-size:58px;line-height:104px}
+#ziel{position:absolute;width:62px;height:62px;border-radius:50%;border:7px solid #ffab91;background:#1d0b16}
+#zeit{position:absolute;left:0;right:0;bottom:0;height:10px}#zeit i{display:block;height:100%;background:#7fd0cc;transform-origin:left;transform:scaleX(0)}.laeuft i{animation:ab var(--d) linear}
+@keyframes ab{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+#ergebnis{min-height:26px;font-weight:700;margin:0}
+#kampfliste{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.gegner{background:var(--fl);border-radius:4px;padding:20px}.gegner h3{margin:0}
+.g-box{fill:var(--bg);stroke:var(--leise);stroke-width:1.5}.g-st{fill:var(--ink);stroke:none}.g-gut{fill:var(--gruen);stroke:none}.g-rot{fill:var(--rot);stroke:none}
+svg text{font:500 15px 'Alegreya Sans','Segoe UI',sans-serif;fill:var(--ink)}svg .g-st-t,svg .g-gut-t,svg .g-rot-t,svg .g-pu-t{fill:var(--bg);font-weight:800}svg .g-kl{fill:var(--leise);font-weight:700}
+.g-pf,.g-wand{fill:none;stroke:var(--leise);stroke-width:2}.g-wand{stroke-width:4}.g-fen{stroke:var(--gruen);stroke-width:8}.g-mu{fill:none;stroke:var(--ink);stroke-width:7}.g-pu{fill:var(--ink)}.g-pu.g-gut{fill:var(--gruen)}.g-pu.g-rot{fill:var(--rot);stroke:var(--bg);stroke-width:2}
+@media(max-width:799px){#held{height:auto;aspect-ratio:520/470;max-height:62vh}.titel{position:static;width:auto;padding:18px 16px 26px}h1{font-size:clamp(40px,12vw,64px)}.zwei,#kampfliste{grid-template-columns:minmax(0,1fr)}.inhalt{display:block}.episode{background-image:none}.episode :is(p,h2){max-width:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.laeuft i{animation-timing-function:steps(6)}}

@@ -25,6 +25,7 @@ Deutsche Komplettlösungen für das Spieleregal Savepoint. Jede hat ihr eigenes 
 | The Legend of Dragoon | `dragoon` |
 | MediEvil | `medievil` |
 | The Legend of Spyro: A New Beginning | `spyro-anb` |
+| The Wolf Among Us | `wolfamongus` |
 
 ## Ins eigene Regal holen
 

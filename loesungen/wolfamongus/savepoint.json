@@ -1,0 +1,179 @@
+{
+  "titel": "The Wolf Among us",
+  "untertitel": "",
+  "plattform": "PC",
+  "farbe": "#ffab91",
+  "grund": "#1d0b16",
+  "schrift": "schriften/limelight-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "ruhestoerung",
+      "name": "Lärm bei Mr. Toad"
+    },
+    {
+      "id": "zigarette",
+      "name": "Die Frau mit dem Band"
+    },
+    {
+      "id": "woodlands",
+      "name": "Heimweg in die Woodlands"
+    },
+    {
+      "id": "wohnung",
+      "name": "Bigbys Wohnung"
+    },
+    {
+      "id": "fundort",
+      "name": "Der Fund auf der Treppe"
+    },
+    {
+      "id": "buero",
+      "name": "Ring und Bücher im Büro"
+    },
+    {
+      "id": "spiegel",
+      "name": "Spiegel und zwei Notrufe"
+    },
+    {
+      "id": "lawrence",
+      "name": "Wohnung von Lawrence"
+    },
+    {
+      "id": "verfolgung",
+      "name": "Jagd durchs Treppenhaus"
+    },
+    {
+      "id": "toadluege",
+      "name": "Toads Lügen aufdecken"
+    },
+    {
+      "id": "triptrap",
+      "name": "Abend im Trip Trap"
+    },
+    {
+      "id": "verhaftung",
+      "name": "Nur einer kommt mit"
+    },
+    {
+      "id": "wache",
+      "name": "Auf der Polizeiwache"
+    },
+    {
+      "id": "verhoer",
+      "name": "Das Verhör im Keller"
+    },
+    {
+      "id": "tj",
+      "name": "TJ und der Spiegel"
+    },
+    {
+      "id": "brunnen",
+      "name": "Untersuchung am Brunnen"
+    },
+    {
+      "id": "holly",
+      "name": "Schlechte Nachricht für Holly"
+    },
+    {
+      "id": "club",
+      "name": "Georgies Auftragsbuch"
+    },
+    {
+      "id": "garderobe",
+      "name": "Nerissa in der Garderobe"
+    },
+    {
+      "id": "hotel",
+      "name": "Flurkampf im Open Arms"
+    },
+    {
+      "id": "zimmer207",
+      "name": "Zimmer 207"
+    },
+    {
+      "id": "trauerfeier",
+      "name": "Abschied von Lily"
+    },
+    {
+      "id": "cranesbuero",
+      "name": "Spuren auf Cranes Tisch"
+    },
+    {
+      "id": "craneswohnung",
+      "name": "Cranes Wohnung"
+    },
+    {
+      "id": "tweedlebuero",
+      "name": "Büro der Tweedles"
+    },
+    {
+      "id": "lilyskiste",
+      "name": "Lilys Kiste in der Bar"
+    },
+    {
+      "id": "greenleaf",
+      "name": "Auntie Greenleaf"
+    },
+    {
+      "id": "hinterhalt",
+      "name": "Hinterhalt auf der Straße"
+    },
+    {
+      "id": "silber",
+      "name": "Silber im Bauch"
+    },
+    {
+      "id": "nerissa",
+      "name": "Nerissas Warnung"
+    },
+    {
+      "id": "schulden",
+      "name": "Die Schulden des Paars"
+    },
+    {
+      "id": "luckypawn",
+      "name": "Pfandhaus Lucky Pawn"
+    },
+    {
+      "id": "cutabove",
+      "name": "Metzgerei Cut Above"
+    },
+    {
+      "id": "scherbe",
+      "name": "Der Spiegel wird ganz"
+    },
+    {
+      "id": "wandertuer",
+      "name": "Die wandernde Tür"
+    },
+    {
+      "id": "kapelle",
+      "name": "Im Versteck"
+    },
+    {
+      "id": "autojagd",
+      "name": "Jagd über die Dächer"
+    },
+    {
+      "id": "baender",
+      "name": "Das Geheimnis der Bänder"
+    },
+    {
+      "id": "metallwerk",
+      "name": "Sheppard Metalworks"
+    },
+    {
+      "id": "gestellt",
+      "name": "Der Crooked Man gestellt"
+    },
+    {
+      "id": "gericht",
+      "name": "Gericht am Brunnen"
+    },
+    {
+      "id": "abschied",
+      "name": "Ein letztes Gespräch"
+    }
+  ]
+}
