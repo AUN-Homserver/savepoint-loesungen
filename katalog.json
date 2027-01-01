@@ -221,6 +221,17 @@
    "paket": "pakete/medievil-ade253e88fbcc57a.json"
   },
   {
+   "id": "rdr2",
+   "titel": "Red Dead Redemption 2",
+   "untertitel": "",
+   "plattform": "PC",
+   "farbe": "#ff9a7d",
+   "grund": "#14211f",
+   "stationen": 54,
+   "pruefsumme": "b1d1b144511cf4a9e8c33894998b2036a60140ca05d00e8b73f13f1ed3185494",
+   "paket": "pakete/rdr2-b1d1b144511cf4a9.json"
+  },
+  {
    "id": "spyro-anb",
    "titel": "The Legend of Spyro - A New Beginning",
    "untertitel": "",
