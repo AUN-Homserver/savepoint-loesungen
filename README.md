@@ -24,6 +24,7 @@ Deutsche Komplettlösungen für das Spieleregal Savepoint. Jede hat ihr eigenes 
 | Legend of Legaia | `legaia` |
 | The Legend of Dragoon | `dragoon` |
 | MediEvil | `medievil` |
+| Red Dead Redemption 2 | `rdr2` |
 | The Legend of Spyro: A New Beginning | `spyro-anb` |
 | The Wolf Among Us | `wolfamongus` |
 

@@ -1,0 +1,92 @@
+:root{color-scheme:light dark;
+--grund:light-dark(#edf1ec,#121b1a);--flaeche:light-dark(#dfe7df,#1b2826);--tief:light-dark(#cfdad0,#263633);
+--tinte:light-dark(#16211f,#e9efe9);--leise:light-dark(#465650,#a9bab3);--linie:light-dark(#a9b9af,#3c514c);
+--rot:light-dark(#b22a18,#ff9a7d);--rotfl:light-dark(#b22a18,#ff9a7d);--aufrot:light-dark(#fff,#16211f);
+--gruen:light-dark(#22614e,#7fc9ae);--nacht:#14211f;--titel:"Holtwood One SC",serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--grund);color:var(--tinte);font:400 17px/1.55 "Libre Franklin",system-ui,sans-serif;padding-bottom:110px;overflow-wrap:break-word}
+a{color:var(--rot);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--rot);outline-offset:3px}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+p,ul,ol,dl,figure{margin:0 0 1em}small{display:block;font-size:15px;line-height:1.45;color:var(--leise)}
+.sprung{position:absolute;left:-999px;background:var(--nacht);color:#fff;padding:12px;z-index:9}.sprung:focus{left:8px;top:8px}
+/* Titel */
+.kopf{position:relative;background:#14211f;color:#fff;height:min(88svh,820px);min-height:560px;overflow:hidden}
+#held{position:absolute;inset:0;width:100%;height:100%;display:block}
+.titel{position:relative;max-width:1180px;margin:auto;padding:36px 24px;color:#22100c}
+h1{font:400 clamp(35px,5.9vw,80px)/1.02 var(--titel);margin:0 0 14px;max-width:10em}
+h1 span{display:block}
+.titel p{max-width:25em;font-weight:600;font-size:18px;line-height:1.4;margin:0}
+.los{position:absolute;left:0;right:0;bottom:26px;z-index:2}.los>div{max-width:1180px;margin:auto;padding:0 24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+#weiter{background:#ff9a7d;color:#16211f;border:0;padding:14px 24px;min-height:52px;font-weight:800;font-size:18px;border-radius:2px;text-align:left}
+#weiter:hover{background:#ffb59f}#weiter:focus-visible{outline-color:#fff}#stand{color:#fff;font-weight:600}
+nav{background:#14211f;color:#fff;position:sticky;top:0;z-index:5}
+nav div{max-width:1180px;margin:auto;padding:0 12px;display:flex;overflow-x:auto;scrollbar-width:none}
+nav a{color:#fff;text-decoration:none;font-weight:600;padding:0 13px;min-height:52px;display:flex;align-items:center;white-space:nowrap}
+nav a:hover,nav a[aria-current]{box-shadow:inset 0 -4px #ff9a7d}nav a:focus-visible{outline-color:#fff;outline-offset:-4px}
+main>section,.suchzeile{max-width:1180px;margin:auto;padding:56px 24px 24px}
+h2{font:400 clamp(27px,3.6vw,42px)/1.12 var(--titel);margin:0 0 18px}
+h3{font-size:21px;line-height:1.25;font-weight:800;margin:0 0 10px}h4{font-size:17px;font-weight:800;margin:22px 0 6px}
+.gross{font-size:21px;line-height:1.45;max-width:38em}.klein{font-size:15px;color:var(--leise)}
+.zwei{display:grid;gap:12px 56px}ul,ol{padding-left:1.3em}li{margin-bottom:.45em}li::marker{color:var(--rot);font-weight:800}
+.tasten{display:grid;gap:0}.tasten div{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:8px 0;border-bottom:1px solid var(--linie)}.tasten dt{font-weight:800}.tasten dd{margin:0}
+/* Suche und Kapitel */
+.suchzeile{padding-bottom:30px}#suchb label{display:block;font-weight:800;margin-bottom:6px}
+#q{width:100%;max-width:520px;min-height:50px;font-size:17px;padding:0 14px;background:var(--flaeche);border:2px solid var(--leise);border-radius:2px}
+#treffer{min-height:1.5em;margin:6px 0 0;color:var(--leise)}
+.kapitelwahl{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.kapitelwahl a{min-height:44px;display:flex;align-items:center;padding:0 14px;background:var(--flaeche);color:var(--tinte);text-decoration:none;font-weight:600;border-radius:2px}.kapitelwahl a:hover{background:var(--tief)}
+.kapitel{background:#14211f;color:#fff;margin-top:56px;position:relative}
+.kapitel:first-child{margin-top:0}
+.kapitel .hz{display:block;width:100%;height:clamp(54px,9vw,110px);background:linear-gradient(#ffb592,#e8553a)}
+.hz path{fill:#14211f}.hz .schnee{fill:#f4e3da}
+.kapitel div{max-width:1180px;margin:auto;padding:16px 24px 28px}.kapitel p{margin:0;max-width:44em}.kapitel h2{margin:0 0 8px}.kapitel h2 small{font:700 17px "Libre Franklin",sans-serif;color:#ff9a7d;margin-bottom:4px}
+/* Stationen entlang des Pfads */
+.ort{max-width:1180px;margin:auto;padding:44px 24px 20px 58px;position:relative}
+.ort::before{content:"";position:absolute;left:31px;top:0;bottom:0;border-left:3px dashed var(--linie)}
+.ort::after{content:"";position:absolute;left:22px;top:49px;width:21px;height:21px;border-radius:50%;background:var(--grund);border:4px solid var(--rot)}
+.ort.fertig::after{background:var(--gruen);border-color:var(--gruen)}
+.ort h3{font-size:27px;margin-bottom:6px}.ort.fertig h3{color:var(--leise)}
+.missionen{list-style:none;padding:0;margin:0 0 18px;font-size:16px}.missionen li{margin:0 0 2px}.missionen b{font-weight:700}.missionen span{color:var(--leise)}
+.warn{background:var(--rotfl);color:var(--aufrot);padding:13px 16px;border-radius:2px;max-width:48em}.warn b{display:block}.warn a{color:inherit}
+.inhalt{display:grid;gap:22px 48px}.inhalt ol{max-width:42em;margin-bottom:12px}
+.tipp{max-width:42em;color:var(--leise)}.tipp b{color:var(--tinte)}
+figure svg{display:block;width:100%;max-width:440px;height:auto;background:var(--flaeche);border-radius:2px}
+.kampf{max-width:48em;background:var(--flaeche);padding:6px 16px}.kampf div{padding:9px 0;border-bottom:1px solid var(--linie)}.kampf div:last-child{border:0}.kampf dt{font-weight:800}.kampf dd{margin:0}
+.ck{display:flex;gap:12px;align-items:flex-start;min-height:44px;padding:9px 0;cursor:pointer}
+.ck input,.nur input{appearance:none;flex:none;width:26px;height:26px;margin:0;border:2px solid var(--leise);border-radius:2px;background:var(--grund);display:grid;place-items:center}
+.ck input:checked{background:var(--gruen);border-color:var(--gruen)}.ck input:checked::after{content:"";width:7px;height:13px;border:solid var(--grund);border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
+.ck b{font-weight:700}.ck em,.marke{font-style:normal;font-size:14px;font-weight:700;color:var(--rot);white-space:nowrap}
+.erledigt{display:inline-block;margin-top:10px}.erledigt .ck{background:var(--tief);padding:11px 20px 11px 14px;font-weight:800;border-radius:2px;align-items:center}
+/* Fristen */
+.fristen{list-style:none;padding:0}.fristen li{display:grid;gap:2px 28px;padding:14px 0;border-bottom:1px solid var(--linie);margin:0}.fristen a{font-weight:800}.fristen .vorbei :not(input){color:var(--leise)}
+/* Werkzeuge */
+.werk{background:var(--flaeche);padding:20px;border-radius:2px}
+.uhr{display:grid;gap:22px 40px;align-items:center}
+#blatt{width:min(260px,80vw);margin:auto;display:block}.uz{fill:var(--grund);stroke:var(--leise);stroke-width:3}.uz-n{fill:var(--rot);opacity:.28}.uz-t{font:700 15px "Libre Franklin",sans-serif;fill:var(--tinte)}.uz-h{stroke:var(--rot);stroke-width:6;stroke-linecap:round}
+input[type=range]{width:100%;height:44px;accent-color:var(--rot)}.feldname{font-weight:800;display:block}
+.wahl{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.wahl button,.knopf{min-height:46px;padding:0 18px;border:2px solid var(--leise);background:none;font-weight:700;border-radius:2px}.wahl [aria-pressed=true]{background:var(--gruen);border-color:var(--gruen);color:var(--grund)}
+.liste{display:grid;gap:0 44px}.liste>*{border-bottom:1px solid var(--linie);min-width:0}
+.zu :not(input){color:var(--leise)}.summe{font-size:20px;font-weight:800;margin:14px 0 4px}
+.balken{height:14px;background:var(--tief);margin:8px 0 14px}.balken i{display:block;height:100%;background:var(--gruen);width:0}
+.zahl{display:inline-flex;align-items:center;gap:10px;font-weight:700}.zahl input{width:120px;min-height:46px;padding:0 10px;font-size:17px;background:var(--grund);border:2px solid var(--leise);border-radius:2px}
+#arena{position:relative;height:330px;background:linear-gradient(#ffb592 0 62%,#9d3526 62%);overflow:hidden;border-radius:2px;touch-action:none;user-select:none;-webkit-user-select:none}
+#arena svg{position:absolute;inset:0;width:100%;height:100%}#hand{position:absolute;width:58px;height:58px;border-radius:50%;border:4px solid #14211f;background:#ff9a7d;padding:0;transform:translate(-50%,-50%)}#hand::after{content:"";position:absolute;inset:15px;border-radius:50%;background:#14211f}
+#ruf{position:absolute;left:0;right:0;top:14px;text-align:center;font-weight:800;font-size:21px;color:#22100c;margin:0;padding:0 10px}
+#ziehen{width:100%;min-height:76px;margin-top:12px;background:#14211f;color:#fff;border:0;font-weight:800;font-size:18px;border-radius:2px;touch-action:none;user-select:none;-webkit-user-select:none;position:relative;overflow:hidden}#ziehen i{position:absolute;left:0;top:0;bottom:0;width:0;background:#b22a18}#ziehen span{position:relative}
+.nebenknopf{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:12px}#urteil{margin:0;font-weight:600;min-height:1.5em}
+/* Sammelliste */
+details{border-top:3px solid var(--tinte)}summary{display:flex;justify-content:space-between;gap:14px;align-items:center;min-height:60px;cursor:pointer;font-size:19px;font-weight:800;list-style:none}summary::-webkit-details-marker{display:none}summary span{font-size:16px;color:var(--leise);white-space:nowrap}summary b{padding-left:1em;text-indent:-1em}summary b::before{content:"+";display:inline-block;width:1em;text-indent:0;color:var(--rot)}details[open]>summary b::before{content:"–"}
+details>p{max-width:46em}details[open]{padding-bottom:22px}
+.fach{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.fach .ck{flex:1;min-width:0}.fach>a{padding:10px 0;min-height:44px;font-weight:600}
+.nurv .liste>:not(.v){display:none}.nurv details:not(.hatv){display:none}
+.gegner{padding:20px 0;border-bottom:1px solid var(--linie)}.gegner h3{margin:0}.gegner .kampf{background:none;padding:0;margin:0}.gegner .kampf div{border:0;padding:4px 0}
+/* Zeichnungen */
+svg text{font:600 14px "Libre Franklin",sans-serif;fill:var(--tinte)}svg .g-kl{font-size:13px;fill:var(--leise)}svg .g-gr{font:400 27px var(--titel)}svg .g-hell-t{fill:#fff}
+.g-fl{fill:var(--tief);stroke:var(--tinte);stroke-width:2}.g-dunkel{fill:light-dark(#22302d,#0b1211);stroke:light-dark(#22302d,#9db1a9);stroke-width:1}.g-hell{fill:light-dark(#fff,#dfe7df);stroke:#22302d}.g-boden{fill:light-dark(#c3d2c3,#2c403a)}.g-weg{fill:light-dark(#edf1ec,#40574f)}.g-wasser{fill:light-dark(#a9cbd0,#27505a)}
+.g-rot-fl{fill:#b22a18;stroke:#b22a18}.g-gut{fill:#22614e;stroke:#22614e}.g-li{fill:none;stroke:var(--tinte);stroke-width:3}.g-pf{fill:none;stroke:var(--tinte);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.g-pf.g-rot{stroke:var(--rot)}.g-strich{fill:none;stroke:var(--tinte);stroke-width:2;stroke-dasharray:6 6}.g-gleis{fill:none;stroke:var(--tinte);stroke-width:9;stroke-dasharray:3 9}.g-weg-li{fill:none;stroke:var(--linie);stroke-width:16;stroke-linecap:round}
+.g-nr{fill:#22302d;stroke:#fff;stroke-width:1.5}.g-nr.g-rot-fl{fill:#b22a18}svg .g-nr-t{fill:#fff;font-weight:800}.g-spur{fill:none;stroke:var(--linie);stroke-width:9}.g-ring{fill:none;stroke:var(--rot);stroke-width:9}.g-zeiger{stroke:#fff;stroke-width:5;stroke-linecap:round}
+@media(min-width:800px){body{font-size:18px}.zwei{grid-template-columns:1fr 1fr}.liste{grid-template-columns:1fr 1fr}.uhr{grid-template-columns:280px 1fr}.titel{padding-top:64px}.fristen li{grid-template-columns:300px 1fr}.ort{padding-left:84px}.ort::before{left:40px}.ort::after{left:31px;top:50px}.ort h3{font-size:31px}}
+@media(min-width:1020px){.mitbild{grid-template-columns:minmax(0,1fr) 400px}#kampfliste{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
