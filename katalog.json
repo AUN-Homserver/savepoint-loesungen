@@ -230,6 +230,17 @@
    "stationen": 50,
    "pruefsumme": "6d7607377ae40733711adf21cc6ffffadd8208410e62bc809047b31318f40df4",
    "paket": "pakete/spyro-anb-6d7607377ae40733.json"
+  },
+  {
+   "id": "wolfamongus",
+   "titel": "The Wolf Among Us",
+   "untertitel": "",
+   "plattform": "PC",
+   "farbe": "#ffab91",
+   "grund": "#1d0b16",
+   "stationen": 42,
+   "pruefsumme": "71d25b242799c755768dee19eebc6c658829fd230efb9d73bed14ccd20c4ff3c",
+   "paket": "pakete/wolfamongus-71d25b242799c755.json"
   }
  ]
 }
