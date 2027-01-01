@@ -1,0 +1,227 @@
+{
+  "titel": "Red Dead Redemption 2",
+  "untertitel": "",
+  "plattform": "PC",
+  "farbe": "#ff9a7d",
+  "grund": "#14211f",
+  "schrift": "schriften/holtwood-one-sc-latin-400-normal.woff2",
+  "titelmass": 1,
+  "stationen": [
+    {
+      "id": "adler",
+      "name": "Die Adler-Farm"
+    },
+    {
+      "id": "wolfsberg",
+      "name": "Wölfe und Hirsche"
+    },
+    {
+      "id": "odriscolls",
+      "name": "Das Lager der O’Driscolls"
+    },
+    {
+      "id": "cornwallzug",
+      "name": "Cornwalls Zug"
+    },
+    {
+      "id": "valentine",
+      "name": "Erste Tage in Valentine"
+    },
+    {
+      "id": "baerenjagd",
+      "name": "Bärenjagd mit Hosea"
+    },
+    {
+      "id": "schulden",
+      "name": "Schulden für Strauss"
+    },
+    {
+      "id": "wunderoel",
+      "name": "Wunderöl und Mary Linton"
+    },
+    {
+      "id": "sixpoint",
+      "name": "Six Point Cabin"
+    },
+    {
+      "id": "ausflug",
+      "name": "Kutsche, Angelrute, Saloon"
+    },
+    {
+      "id": "sean",
+      "name": "Sean befreien"
+    },
+    {
+      "id": "strawberry",
+      "name": "Micah in Strawberry"
+    },
+    {
+      "id": "oelzug",
+      "name": "Der Ölwagen und der Zug"
+    },
+    {
+      "id": "schafe",
+      "name": "Schafe und Cornwalls Männer"
+    },
+    {
+      "id": "neuersueden",
+      "name": "Ankunft in Rhodes"
+    },
+    {
+      "id": "destille",
+      "name": "Schnapsbrenner und Shady Belle"
+    },
+    {
+      "id": "liebende",
+      "name": "Beau, Penelope und zwei Schuldner"
+    },
+    {
+      "id": "bankvalentine",
+      "name": "Bankraub und die brennende Scheune"
+    },
+    {
+      "id": "schnaps",
+      "name": "Gestohlener Schnaps, gestohlene Pferde"
+    },
+    {
+      "id": "trelawny",
+      "name": "Trelawny wird vermisst"
+    },
+    {
+      "id": "tabak",
+      "name": "Feuer auf den Tabakfeldern"
+    },
+    {
+      "id": "gefangen",
+      "name": "Gefangen bei Colm"
+    },
+    {
+      "id": "hinterhalt",
+      "name": "Hinterhalt in Rhodes"
+    },
+    {
+      "id": "braithwaite",
+      "name": "Braithwaite Manor und Umzug"
+    },
+    {
+      "id": "saintdenis",
+      "name": "Saint Denis und Angelo Bronte"
+    },
+    {
+      "id": "helfer",
+      "name": "Gute Taten in Saint Denis"
+    },
+    {
+      "id": "gartenfest",
+      "name": "Tilly und das Gartenfest"
+    },
+    {
+      "id": "pokerboot",
+      "name": "Pokerspiel auf dem Flussboot"
+    },
+    {
+      "id": "angriff",
+      "name": "Angriff auf Shady Belle"
+    },
+    {
+      "id": "eagleflies",
+      "name": "Einbruch in die Ölraffinerie"
+    },
+    {
+      "id": "strassenbahn",
+      "name": "Überfall an der Straßenbahn"
+    },
+    {
+      "id": "bronte",
+      "name": "Der Sumpf und Brontes Villa"
+    },
+    {
+      "id": "bank",
+      "name": "Die Bank von Saint Denis"
+    },
+    {
+      "id": "guarma",
+      "name": "Gestrandet auf Guarma"
+    },
+    {
+      "id": "plantage",
+      "name": "Gefangene und das Kriegsschiff"
+    },
+    {
+      "id": "abreise",
+      "name": "Oberst Fussar"
+    },
+    {
+      "id": "lakay",
+      "name": "Zurück in Lakay"
+    },
+    {
+      "id": "beaverhollow",
+      "name": "Diagnose und Murfree-Höhle"
+    },
+    {
+      "id": "ballon",
+      "name": "Ballon und Gefängnis"
+    },
+    {
+      "id": "abbitte",
+      "name": "Abbitte leisten"
+    },
+    {
+      "id": "annesburg",
+      "name": "Annesburg, Van Horn und die Brücke"
+    },
+    {
+      "id": "wapiti",
+      "name": "Hilfe für die Wapiti"
+    },
+    {
+      "id": "colm",
+      "name": "Abschied von Colm"
+    },
+    {
+      "id": "favours",
+      "name": "Die Armee schlägt zurück"
+    },
+    {
+      "id": "fortwallace",
+      "name": "Fort Wallace und die letzte Schlacht"
+    },
+    {
+      "id": "letzterzug",
+      "name": "Der letzte Zug"
+    },
+    {
+      "id": "ende",
+      "name": "Arthurs letzter Ritt"
+    },
+    {
+      "id": "ranch",
+      "name": "Arbeit auf der Ranch"
+    },
+    {
+      "id": "laramie",
+      "name": "Die Laramie-Bande"
+    },
+    {
+      "id": "neubau",
+      "name": "Ein Haus für Abigail"
+    },
+    {
+      "id": "skinner",
+      "name": "Cortez und Uncles Rettung"
+    },
+    {
+      "id": "familie",
+      "name": "Jack, der Bär und der Antrag"
+    },
+    {
+      "id": "rache",
+      "name": "Abrechnung auf Mount Hagen"
+    },
+    {
+      "id": "danach",
+      "name": "Danach: New Austin und 100 %"
+    }
+  ]
+}
